@@ -17,3 +17,4 @@ clear all  % borra todas las variables que estén activas
 close all  % cierra las gráficas y cuadros de diálogo
 clc        % limpia la ventan de comandos
 ```
+_Nota: Se sugiere que como buena práctica de programación estos tres comandos siempre estén al inicio de un código de MATLAB_
