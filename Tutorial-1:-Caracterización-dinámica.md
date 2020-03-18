@@ -22,3 +22,6 @@ close all  % cierra las gráficas y cuadros de diálogo
 clc        % limpia la ventan de comandos
 ```
 _Nota: Se sugiere que como buena práctica de programación estos tres comandos siempre estén al inicio de un código de MATLAB_
+
+3. Declaración de los parámetros del circuito
+$$V_i$$
