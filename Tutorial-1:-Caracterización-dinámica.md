@@ -23,5 +23,10 @@ clc        % limpia la ventan de comandos
 ```
 _Nota: Se sugiere que como buena práctica de programación estos tres comandos siempre estén al inicio de un código de MATLAB_
 
-3. Declaración de los parámetros del circuito $V_i$
-
+3. Declaración de los parámetros del circuito y de la amplitud del voltaje de entrada 
+```MATLAB
+R = 10E3; % resitor 10 kilo-Ohms
+C = 100E-9; %capacitor 100 nano-Farads
+tau = R*C;  %constante de tiempo
+A = 5;     % amplitud voltaje de entrada 5 volts
+```
