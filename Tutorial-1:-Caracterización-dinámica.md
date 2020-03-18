@@ -11,7 +11,11 @@ Simule la respuesta en el tiempo de dicho circuito en MATLAB.
 
 # Tutorial paso a paso
 1. Abra un editor de MATLAB. Esto lo puede realizar tecleando el comando `edit` en el **Command Window** de MATLAB.
-    _Puede ir copiando los fragmentos de código que se muestran e ir ejecutando el programa cada que añada un nuevo fragmento_
+
+<div class="text-red mb-2">
+  _Puede ir copiando los fragmentos de código que se muestran e ir ejecutando el programa cada que añada un nuevo fragmento_
+</div>
+    
 2. Inicie el script o programa con el siguiente código
 ```MATLAB
 clear all  % borra todas las variables que estén activas
