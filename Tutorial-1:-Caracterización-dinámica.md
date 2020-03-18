@@ -5,3 +5,4 @@ Es importante que antes de comenzar este tutorial hayas leído la presentación 
 
 ## Actividad 1. 
 El circuito equivalente de un sensor capacitivo de humedad y su etapa de acondicionamiento tienen la siguiente estructura
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc.PNG)
