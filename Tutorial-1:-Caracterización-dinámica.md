@@ -6,3 +6,14 @@ Es importante que antes de comenzar este tutorial hayas leído la presentación 
 ## Actividad 1. 
 El circuito equivalente de un sensor capacitivo de humedad y su etapa de acondicionamiento tienen la siguiente estructura
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc.PNG)
+
+Simule la respuesta en el tiempo de dicho circuito en MATLAB.
+
+# Tutorial paso a paso
+1. Abra un editor de MATLAB. Esto lo puede realizar tecleando el comando `edit` en el **Command Window** de MATLAB.
+2. Inicie el script o programa con el siguiente código
+```MATLAB
+clear all  % borra todas las variables que estén activas
+close all  % cierra las gráficas y cuadros de diálogo
+clc        % limpia la ventan de comandos
+```
