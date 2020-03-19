@@ -28,3 +28,28 @@ fp = 10E3;    % Polo en 10 kHz
 wp = 2*pi*fp; % Polo en radianes
 tau = 1/wp;   % Polo en segundos (cte. de tiempo)
 ```
+
+2. **Vector de frecuencias**
+
+Dado que se realizará un análisis en frecuencia, es necesario definir un vector con puntos de frecuencia, los cuales serán evaluados en la función de transferencia
+
+```MATLAB
+%vector de frecuencias logarítimicamente espaciado en Hz
+f = logspace (2,5,100); % desde 1x10^2 Hz (100 Hz): Primer argumento
+                        % hasta  1x10^5 Hz (100 kHz) : Segundo argumento
+                        % en 100 puntos: tercer argumento
+                        
+%vector de frecuencias logarítimicamente espaciado en rad/s
+w = 2*pi*f;
+```
+
+2. **Función de transferencia**
+
+La función de transferencia es el cociente del numerador y el denominador definidos como
+
+```MATLAB
+num = K;
+den = 1 + j*w*tau;
+
+G = num./den; % Función de transferencia, es un número complejo
+```
