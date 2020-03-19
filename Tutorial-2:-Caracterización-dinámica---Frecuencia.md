@@ -87,7 +87,14 @@ El resultado de la ejecución del programa deber ser el siguiente
 De solución a los siguientes ejercicios, obtenga la respuesta punto a punto incluyendo gráficas y cálculos según sea el caso. La entrega deberá hacerse en un documento .pdf enviándola al correo del profesor.
 
 1. Modifique el programa de MATLAB para que:
+
   1.1. Grafique el diagrama de Bode como función de la frecuencia pero esta vez en Hz.
+
   1.2. Grafique la fase de la función de transferencia en grados y no en radianes
+
   1.3  Muestre un `Data tip` de acuerdo con los datos obtenidos en los cálculos de la Presentación, es decir para mostrar 
        la frecuencia en donde el error es 0.1 dB.
+
+2. Tomando como base el programa anterior, de solución para la segunda parte del ejercicio:
+
+   El mismo sistema de instrumentación procesa señales cuya fase varía de 0 a 45°, ¿cuál es el BW con un error menor del 1%?
