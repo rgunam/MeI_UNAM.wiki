@@ -45,7 +45,7 @@ ts = 0.1e-4;       %intervalo de tiempo 0.01 ms
 t = [0:ts:ts*(N-1)]';
 ```
 
-5. Grafica la señal de entrada para observar su comportamiento
+5. Grafica la señal de entrada _Vi_ para observar su comportamiento
 
 ```MATLAB
 figure     %crea una nueva ventana para la gráfica
@@ -61,3 +61,15 @@ Sí todo va bien, debieras obtener una gráfica como la siguiente
 ```MATLAB
 Vc = Vi.*(1-exp(-t./tau));
 ```
+
+7. Grafica la señal de salida _Vc_ para observar su comportamiento
+
+```MATLAB
+figure        %crea una nueva ventana para la gráfica
+plot(t,Vc,'r','linewidth',2) 
+xlabel('Tiempo [s]')
+ylabel('Vc(t) [V]')
+```
+
+Sí todo es correcto, debieras obtener una gráfica como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/step_out.png)
