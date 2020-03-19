@@ -82,3 +82,9 @@ Una vez seleccionado **Data tips**, el cursor cambiara de flecha a cruz cuando s
 
 9. Usando la herramienta **Data tips**, ¿qué valor tiene la amplitud del voltaje Vc en un tiempo de 4.6 ms?
 **Compara tu respuesta con el cálculo obtenido con la ecuación obtenida en la Diapositiva 12/32 de la Presentación**
+
+***
+# ACTIVIDAD
+Para comprobar que todo ha funcionado correctamente y has logrado simular el ejercicio. Obtén una captura de pantalla mostrando el **Data tip** en un tiempo de 6.9 ms y envíala al correo del profesor rramirezc@iingen.unam.mx. El asunto del correo es **Actividad 1 2020-2**.
+
+### Fecha de entrega: Lunes 23 de marzo de 2020.
