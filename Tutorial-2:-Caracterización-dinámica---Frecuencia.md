@@ -79,4 +79,4 @@ semilogx(w,Fase_G); %semilogx: grafica con eje horizontal en escala logarítimic
 ```
 El resultado de la ejecución del programa deber ser el siguiente
 
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/frec_resp.PNG)
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/frec_resp.png)
