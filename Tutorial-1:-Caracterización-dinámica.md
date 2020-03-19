@@ -73,3 +73,7 @@ ylabel('Vc(t) [V]')
 
 Sí todo es correcto, debieras obtener una gráfica como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/step_out.png)
+
+8. Cursor para obtener información de la gráfica
+En MATLAB es posible obtener información sobre cada punto graficado. Para ello, debes seleccionar la herramienta **Data tips**, la cual aparecerá al acercar el cursor del mouse a la parte superior derecha de la gráfica
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tips.png)
