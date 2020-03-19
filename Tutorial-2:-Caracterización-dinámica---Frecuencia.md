@@ -12,4 +12,5 @@ Un sistema de instrumentación tiene una respuesta caracterizada por una funció
 
 1. **Definición del sistema**
 Al contar con un solo polo, el sistema es de primer orden, cuya estructura es
+
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tf.PNG)
