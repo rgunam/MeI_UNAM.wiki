@@ -77,3 +77,8 @@ Sí todo es correcto, debieras obtener una gráfica como la siguiente
 8. Cursor para obtener información de la gráfica
 En MATLAB es posible obtener información sobre cada punto graficado. Para ello, debes seleccionar la herramienta **Data tips**, la cual aparecerá al acercar el cursor del mouse a la parte superior derecha de la gráfica
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tips.PNG)
+
+Una vez seleccionado **Data tips**, el cursor cambiara de flecha a cruz cuando se acerca a la línea de la gráfica.
+
+9. Usando la herramienta **Data tips**, ¿qué valor tiene la amplitud del voltaje Vc en un tiempo de 4.6 ms?
+**Compara tu respuesta con el cálculo obtenido con la ecuación obtenida en la Diapositiva 12/32 de la Presentación**
