@@ -43,7 +43,16 @@ ts = 0.1e-3;       %intervalo de tiempo 0.1 ms
 
 %vector de tiempo
 t = [0:ts:ts*(N-1)];
-
-figure    %grafica la señal escalón
-plot(t,Vi)
 ```
+
+5. Grafica la señal de entrada para observar su comportamiento
+
+```MATLAB
+figure     %crea una nueva ventana para la gráfica
+plot(t,Vi,'linewidth',2)  % grafica en el eje horizontal tiempo (t)
+                          % y en el eje vertical amplitud (Vi)
+xlabel('Tiempo [s]')
+ylabel('Amplitud [V]')
+```
+Sí todo va bien, debieras obtener una gráfica como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/step_in.png)
