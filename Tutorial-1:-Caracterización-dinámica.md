@@ -85,6 +85,8 @@ Una vez seleccionado **Data tips**, el cursor cambiara de flecha a cruz cuando s
 
 ***
 # ACTIVIDAD
-Para comprobar que todo ha funcionado correctamente y has logrado simular el ejercicio. Obtén una captura de pantalla mostrando el **Data tip** en un tiempo de 6.9 ms y envíala al correo del profesor rramirezc@iingen.unam.mx. El asunto del correo es **Actividad 1 2020-2**.
+Para comprobar que todo ha funcionado correctamente y has logrado simular el ejercicio. Obtén una captura de pantalla mostrando el **Data tip** en un tiempo de 6.9 ms y envíala al correo del profesor rramirezc@iingen.unam.mx. 
+Además incluye, un párrafo de análisis de resultados. Es decir, comparar lo que se obtiene en con el cálculo y con la simulación. Además, ¿qué pasa con el error cuando el tiempo de establecimiento es mayor?
+El asunto del correo es **Actividad 1 2020-2**.
 
 ### Fecha de entrega: Lunes 23 de marzo de 2020.
