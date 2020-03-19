@@ -30,3 +30,20 @@ C = 100E-9; %capacitor 100 nano-Farads
 tau = R*C;  %constante de tiempo
 A = 5;     % amplitud voltaje de entrada 5 volts
 ```
+
+4. Generación de la señal de entrada, la cual es un escalón con amplitud de 5 volts
+```MATLAB
+% crea la señal escalón de entrada Vi
+% consta de 100 zeros al inicio y posteriormente
+% la amplitud cambia a 5 volts a partir durante 1000 instantes
+Vi = [zeros(100,1); A*ones(1000,1)];
+
+N = length(Vi); %calcula la longitud de la señal Vi
+ts = 0.1e-3;       %intervalo de tiempo 0.1 ms
+
+%vector de tiempo
+t = [0:ts:ts*(N-1)];
+
+figure    %grafica la señal escalón
+plot(t,Vi)
+```
