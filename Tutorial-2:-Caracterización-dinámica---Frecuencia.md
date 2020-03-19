@@ -43,7 +43,7 @@ f = logspace (2,5,100); % desde 1x10^2 Hz (100 Hz): Primer argumento
 w = 2*pi*f;
 ```
 
-2. **Función de transferencia**
+3. **Función de transferencia**
 
 La función de transferencia es el cociente del numerador y el denominador definidos como
 
@@ -53,3 +53,30 @@ den = 1 + j*w*tau;
 
 G = num./den; % Función de transferencia, es un número complejo
 ```
+
+4. **Magnitud y fase de la función de transferencia**
+
+Dado que `G` es un número complejo, es necesario obtener su magnitud y fase
+
+```MATLAB
+Mag_G = abs(G);      %calcula la magnitud 
+Fase_G = angle(G);   %angle(.) devuelve el ángulo en radianes
+```
+
+5. Diagrama de Bode 
+
+Para visualizar gráficamente la respuesta en frecuencia del sistema, es necesario graficar la magnitud y la fase de la función de transferencia como función de la frecuencia, es decir, el diagrama de Bode
+
+```MATLAB
+% subplot permite colocar múltiples graficas en una figura
+figure
+subplot(2,1,1)
+semilogx(w,Mag_G)  %semilogx: grafica con eje horizontal en escala logarítimica (frecuencia en radianes)
+
+subplot(2,1,2)
+semilogx(w,Fase_G); %semilogx: grafica con eje horizontal en escala logarítimica (frecuencia en radianes)
+
+```
+El resultado de la ejecución del programa deber ser el siguiente
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/frec_resp.PNG)
