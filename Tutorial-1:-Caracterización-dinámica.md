@@ -39,10 +39,10 @@ A = 5;     % amplitud voltaje de entrada 5 volts
 Vi = [zeros(100,1); A*ones(1000,1)];
 
 N = length(Vi); %calcula la longitud de la señal Vi
-ts = 0.1e-3;       %intervalo de tiempo 0.1 ms
+ts = 0.1e-4;       %intervalo de tiempo 0.01 ms
 
 %vector de tiempo
-t = [0:ts:ts*(N-1)];
+t = [0:ts:ts*(N-1)]';
 ```
 
 5. Grafica la señal de entrada para observar su comportamiento
@@ -56,3 +56,8 @@ ylabel('Amplitud [V]')
 ```
 Sí todo va bien, debieras obtener una gráfica como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/step_in.png)
+
+6. Cálculo del voltaje en el capacitor Vc
+```MATLAB
+Vc = Vi.*(1-exp(-t./tau));
+```
