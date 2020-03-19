@@ -12,6 +12,19 @@ Un sistema de instrumentación tiene una respuesta caracterizada por una funció
 
 # Tutorial paso a paso
 1. **Definición del sistema**
+
 Al contar con un solo polo, el sistema es de primer orden, cuya estructura es
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tf.PNG)
+
+El código MATLAB para definir los parámetros es
+```MATLAB
+clear all
+close all
+clc
+
+K = 10;       % Ganancia estática en la zona plana
+fp = 10E3;    % Polo en 10 kHz
+wp = 2*pi*fp; % Polo en radianes
+tau = 1/wp;   % Polo en segundos (cte. de tiempo)
+```
