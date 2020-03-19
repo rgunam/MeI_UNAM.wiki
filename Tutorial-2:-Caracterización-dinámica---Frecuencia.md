@@ -95,6 +95,13 @@ De solución a los siguientes ejercicios, obtenga la respuesta punto a punto inc
   1.3  Muestre un `Data tip` de acuerdo con los datos obtenidos en los cálculos de la Presentación, es decir para mostrar 
        la frecuencia en donde el error es 0.1 dB.
 
-2. Tomando como base el programa anterior, de solución para la segunda parte del ejercicio:
+2. Tomando como base el programa anterior, modifique las partes relevantes para dar solución a la segunda parte del ejercicio:
 
    El mismo sistema de instrumentación procesa señales cuya fase varía de 0 a 45°, ¿cuál es el BW con un error menor del 1%?
+
+_Nota: En este caso es necesario cambiar el rango de frecuencias para que éste vaya de 10 Hz a 100 kHz_
+
+  2.1  Muestre un `Data tip` de acuerdo con los datos obtenidos en los cálculos de la Presentación, es decir para mostrar 
+       la frecuencia en donde el error es menor al 1%
+
+**Para los puntos anteriores es necesario dar una breve explicación de los resultados obtenidos y su comparación con los cálculos teóricos obtenidos en la presentación**
