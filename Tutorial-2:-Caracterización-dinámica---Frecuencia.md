@@ -63,7 +63,7 @@ Mag_G = abs(G);      %calcula la magnitud
 Fase_G = angle(G);   %angle(.) devuelve el ángulo en radianes
 ```
 
-5. **Diagrama de Bode **
+5. **Diagrama de Bode**
 
 Para visualizar gráficamente la respuesta en frecuencia del sistema, es necesario graficar la magnitud y la fase de la función de transferencia como función de la frecuencia, es decir, el diagrama de Bode
 
@@ -84,7 +84,7 @@ El resultado de la ejecución del programa deber ser el siguiente
 ***
 # ACTIVIDAD 2
 
-De solución a los siguientes ejercicios, obtenga la respuesta punto a punto incluyendo gráficas y cálculos según sea el caso. La entrega deberá hacerse en un documento .pdf enviándola al correo del profesor.
+De solución a los siguientes ejercicios, obtenga la respuesta punto a punto incluyendo gráficas y cálculos según sea el caso. La entrega deberá hacerse en un documento .pdf enviándola al correo del profesor con asunto **ACTIVIDAD 2 MeI 2020-2**
 
 1. Modifique el programa de MATLAB para que:
 
