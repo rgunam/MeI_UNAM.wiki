@@ -106,4 +106,4 @@ _Nota: En este caso es necesario cambiar el rango de frecuencias para que éste 
 
 **Para los puntos anteriores es necesario dar una breve explicación de los resultados obtenidos y su comparación con los cálculos teóricos obtenidos en la presentación**
 
-**FECHA DE ENTREGA: Miércoles 25 de marzo de 2020** 
+**FECHA DE ENTREGA: Viernes 27 de marzo de 2020** 
