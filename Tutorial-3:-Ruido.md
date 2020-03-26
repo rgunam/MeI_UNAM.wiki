@@ -79,3 +79,6 @@ Para verificar que nuestro programa funciona correctamente, debemos obtener las 
 Para cada una de las amplitudes obtenga las gráficas correspondientes de la señales (con ruido) y haga observaciones sobre ellas.
 Además, obtenga el cálculo de la relación señal a ruido en cada caso. ¿Como es la S/N conforme aumenta la amplitud del ruido?
 
+**La entrega deberá hacerse en un documento .pdf enviándola al correo del profesor con asunto ACTIVIDAD 3 MeI 2020-2**
+
+**FECHA DE ENTREGA: Viernes 3 de abril de 2020** 
