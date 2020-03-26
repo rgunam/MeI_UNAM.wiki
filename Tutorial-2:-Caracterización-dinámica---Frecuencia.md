@@ -2,15 +2,14 @@
 # Respuesta en Frecuencia
 
 ## Lectura previa
-Es importante que antes de comenzar este tutorial hayas leído la presentación sobre **Caracterización Dinámica** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Ruido.pdf)
+Es importante que antes de comenzar este tutorial hayas leído la presentación sobre **Caracterización Dinámica** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Caracterizacion_Dinamica.pdf)
 
 
 ***
 ## Ejercicio
-Sea una señal senoidal de voltaje con frecuencia de 200 Hz y amplitud de 10 mV pico. La señal es procesada por un sistema de instrumentación el cual añade ruido blanco, cuya amplitud es inicialmente de 0.05 mV. Realice un programa en MATLAB que simule las condiciones del problema. 
-
+Un sistema de instrumentación tiene una respuesta caracterizada por una función de transferencia con un polo a 10 kHz y una ganancia de 10 en la zona plana. ¿Cuál es el BW a 0.1 dB? 
 # Tutorial paso a paso
-1. **Generación de la señal senoidal**
+1. **Definición del sistema**
 
 Al contar con un solo polo, el sistema es de primer orden, cuya estructura es
 
