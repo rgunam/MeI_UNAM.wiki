@@ -2,16 +2,15 @@
 # Respuesta en Frecuencia
 
 ## Lectura previa
-Es importante que antes de comenzar este tutorial hayas leído la presentación sobre **Caracterización Dinámica** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Caracterizacion_Dinamica.pdf)
+Es importante que antes de comenzar este tutorial hayas leído la presentación sobre **Caracterización Dinámica** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Ruido.pdf)
 
 
 ***
 ## Ejercicio
-Un sistema de instrumentación tiene una respuesta caracterizada por una función de transferencia con un polo a
-10 kHz y una ganancia de 10 en la zona plana. ¿Cuál es el ancho de banda (BW: Bandwith) a 0.1 dB?
+Sea una señal senoidal de voltaje con frecuencia de 200 Hz y amplitud de 10 mV pico. La señal es procesada por un sistema de instrumentación el cual añade ruido blanco, cuya amplitud es inicialmente de 0.05 mV. Realice un programa en MATLAB que simule las condiciones del problema. 
 
 # Tutorial paso a paso
-1. **Definición del sistema**
+1. **Generación de la señal senoidal**
 
 Al contar con un solo polo, el sistema es de primer orden, cuya estructura es
 
@@ -23,10 +22,14 @@ clear all
 close all
 clc
 
-K = 10;       % Ganancia estática en la zona plana
-fp = 10E3;    % Polo en 10 kHz
-wp = 2*pi*fp; % Polo en radianes
-tau = 1/wp;   % Polo en segundos (cte. de tiempo)
+%generación de la señal senoidal
+A = 10e-3;    %Amplitud 10 mV
+N = 100; %Número de muestras
+ts = 1e-4; %Periodo de muestreo (intervalo entre puntos) de la señal
+t = [0:ts:ts*(N-1)]; %vector de tiempo
+f = 200; % Frecuencia de la señal (200 Hz)
+
+Vo = A*sin(2*pi*f*t); %voltaje senoidal sin ruido
 ```
 
 2. **Vector de frecuencias**
