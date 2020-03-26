@@ -49,3 +49,20 @@ nv = sigmav * randn(1,N); %voltaje de ruido
 ```MATLAB
 V = (Vo + nv); % voltaje más ruido
 ```
+
+3. **Obteniendo las gráficas**
+```MATLAB
+figure
+subplot(2,1,1)
+plot(t,Vo)
+ylabel('Voltaje (V)')
+xlabel('Tiempo (s)')
+title ('Señal sin ruido')  % ponemos titulo a la gráfica
+
+subplot(2,1,2)
+plot(t,V)
+ylabel('Voltaje (V)')
+xlabel('Tiempo (s)')
+title (['Señal con ruido de:' num2str(sigmav) 'Vrms'])  % ponemos titulo a la gráfica con el valor de la amplitud del ruido (sigmav)
+```
+Para verificar que nuestro programa funciona correctamente, vamos a graficiad
