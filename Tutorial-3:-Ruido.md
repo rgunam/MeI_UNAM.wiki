@@ -15,7 +15,7 @@ La forma general de una señal senoidal de voltaje es
 _V = A*sin(2*pi*f*t);_ 
 En donde A es la amplitud, f es la frecuencia y t es el tiempo.
 
-El código MATLAB para definir los parámetros es
+El código MATLAB para definir los parámetros y generar la señal es
 ```MATLAB
 clear all
 close all
@@ -29,4 +29,14 @@ t = [0:ts:ts*(N-1)]; %vector de tiempo
 f = 200; % Frecuencia de la señal (200 Hz)
 
 Vo = A*sin(2*pi*f*t); %voltaje senoidal sin ruido
+```
+
+2. **Generación de la señal de ruido**
+
+```MATLAB
+% Ruido blanco -> PDF normal
+sigmav = 5e-3; % 0.05 mV de ruido
+nv = sigmav * randn(1,N); %voltaje de ruido
+                          % N=100 muestras de ruido, para que se puedan sumar
+                          % con las N muestras de la senoidal
 ```
