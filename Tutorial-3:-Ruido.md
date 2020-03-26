@@ -68,3 +68,14 @@ title (['Señal con ruido de:' num2str(sigmav) 'Vrms'])  % ponemos titulo a la g
 Para verificar que nuestro programa funciona correctamente, debemos obtener las siguientes señales
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/ruido_sine.png)
+
+***
+# ACTIVIDAD 3
+
+1) Modifique el programa de MATLAB para que éste calcule la relación señal a ruido (S/N) del sistema de instrumentación. (pg. 4 de la presentación 'Ruido').
+
+2) Modifique el programa para ahora considerar las siguientes amplitudes de ruido (variable sigmav) => 
+0.05mV, 0.1 mV, 1mV y 5 mV. 
+Para cada una de las amplitudes obtenga las gráficas correspondientes de la señales (con ruido) y haga observaciones sobre ellas.
+Además, obtenga el cálculo de la relación señal a ruido en cada caso. ¿Como es la S/N conforme aumenta la amplitud del ruido?
+
