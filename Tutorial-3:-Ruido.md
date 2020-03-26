@@ -6,6 +6,9 @@ Es importante que antes de comenzar este tutorial hayas leído la presentación 
 
 
 ***
+#Ejercicio
+Considere una señal de voltaje senoidal a 200 Hz de frecuencia y amplitud de 10 mV pico. La señal es procesada por un sistema de instrumentación el cual añade ruido blanco, cuyo valor inicialmente es de 0.01 mV rms. Realice un programa en MATLAB que simule la señal senoidal sin ruido y con ruido añadido.
+
 
 # Tutorial paso a paso
 1. **Generación de la señal senoidal**
@@ -35,8 +38,14 @@ Vo = A*sin(2*pi*f*t); %voltaje senoidal sin ruido
 
 ```MATLAB
 % Ruido blanco -> PDF normal
-sigmav = 5e-3; % 0.05 mV de ruido
+sigmav = 0.01e-3; % 0.01 mV de ruido
 nv = sigmav * randn(1,N); %voltaje de ruido
                           % N=100 muestras de ruido, para que se puedan sumar
                           % con las N muestras de la senoidal
+```
+
+3. **Añadiendo el ruido a la señal de voltaje senoidal**
+
+```MATLAB
+V = (Vo + nv); % voltaje más ruido
 ```
