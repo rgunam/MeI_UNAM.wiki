@@ -65,4 +65,6 @@ ylabel('Voltaje (V)')
 xlabel('Tiempo (s)')
 title (['Señal con ruido de:' num2str(sigmav) 'Vrms'])  % ponemos titulo a la gráfica con el valor de la amplitud del ruido (sigmav)
 ```
-Para verificar que nuestro programa funciona correctamente, vamos a graficiad
+Para verificar que nuestro programa funciona correctamente, debemos obtener las siguientes señales
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/ruido_sine.png)
