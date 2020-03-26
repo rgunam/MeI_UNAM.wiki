@@ -10,9 +10,10 @@ Es importante que antes de comenzar este tutorial hayas leído la presentación 
 # Tutorial paso a paso
 1. **Generación de la señal senoidal**
 
-Al contar con un solo polo, el sistema es de primer orden, cuya estructura es
+La forma general de una señal senoidal de voltaje es
 
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tf.PNG)
+_V = A*sin(2*pi*f*t);_ 
+En donde A es la amplitud, f es la frecuencia y t es el tiempo.
 
 El código MATLAB para definir los parámetros es
 ```MATLAB
