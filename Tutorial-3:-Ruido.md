@@ -6,7 +6,7 @@ Es importante que antes de comenzar este tutorial hayas leído la presentación 
 
 
 ***
-#Ejercicio
+# Ejercicio
 Considere una señal de voltaje senoidal a 200 Hz de frecuencia y amplitud de 10 mV pico. La señal es procesada por un sistema de instrumentación el cual añade ruido blanco, cuyo valor inicialmente es de 0.01 mV rms. Realice un programa en MATLAB que simule la señal senoidal sin ruido y con ruido añadido.
 
 
