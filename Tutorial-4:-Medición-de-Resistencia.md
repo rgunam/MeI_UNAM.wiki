@@ -16,7 +16,9 @@ En la Pg. 20 de la presentación sobre [sensores resistivos](https://rgunam.gith
 # Simulación
 Para comprobar los resultados anteriores emplearemos un simulador con interfaz gráfica.
 
-1. Ejecutar el simulador
+1. Descargar el simulador
+
 Descargue el simulador [Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/Simulador_PW.zip)
 
+2. Ejecutar el simulador
 Descomprima la carpeta y ejecute el archivo `app1` (cuidado, no confundir con el archivo `app1.prj`)
