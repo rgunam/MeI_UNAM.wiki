@@ -47,6 +47,10 @@ Una vez que las gráficas se han generado, podemos guardar la información gener
 
 Ahora puedes abrir el archivo que guardaste con un programa para hojas de cálculo y toma una captura de pantalla del contenido.
 
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/hoja.PNG)
+
+_La primera columna es el valor de la resistencia Rx, la segunda columna corresponde al voltaje VAB real, y la tercera al voltaje VAB lineal._
+
 7. Análisis de resultados
 
 Finalmente, haremos un análisis de los datos guardados. Para ello, crea un script en blanco de MATLAB y emplearemos un código, el cual lee un archivo con extensión .csv y almacena su contenido en variables típicas de MATLAB.
@@ -58,7 +62,7 @@ close all
 clc
 
 D = csvread('datos.csv'); %reemplaza  datos, por el nombre de tu archivo
-```
+```MATLAB
 Ahora, con el siguiente fragmento accederemos al contenido de la variable `D`, el cual tiene tantos renglones y columnas como la hoja de cálculo con la que visualizamos previamente su contenido.
 
 ```
@@ -76,4 +80,4 @@ plot(Voltaje, Frecuencia,'.','Markersize',15);
 xlabel('Voltaje [V]')
 ylabel('Frecuencia [Hz]')
 
-```
+``` MATLAB
