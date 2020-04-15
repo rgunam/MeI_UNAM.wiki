@@ -21,21 +21,40 @@ Para comprobar los resultados anteriores emplearemos un simulador con interfaz g
 Descargue el simulador [Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/Simulador_PW.zip)
 
 2. Ejecutar el simulador
+
 Descomprima la carpeta y ejecute el archivo `app1` (cuidado, no confundir con el archivo `app1.prj`). 
 Deberá aparecer una ventana como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/simu.PNG)
 
 3. Introducir los valores del puente de Wheastone para analizar
+
 En el panel del lado izquierdo se encuentran los parámetros del puente con los que deseamos trabajar. En este caso, debemos colocar los valores planteados en el problema.
 
 4. Cálculo del voltaje de salida como función de la resistencia a medir
+
 Al presionar el botón `Calcular` en el panel derecho de la venta, se generará la gráfica del voltaje de salida del puente (eje vertical) y la resistencia a medir (eje horizontal).
 
 5. Análisis de las gráficas
+
 Podemos observar dos curvas, la de color azul corresponde al cálculo del voltaje de salida empleando la ecuación orginal (no lineal) del puente, mientras que en color naranja se observa el voltaje de salida empleando la expresión linealizada.
 **ES IMPORTANTE NOTAR QUE HAY UNA DISCREPANCIA ENTRE LAS MEDICIONES**
 
 6. Guardar datos 
+
 Una vez que las gráficas se han generado, podemos guardar la información generada. Al dar click sobre el botón `Guardar datos` nos aparecerá una ventana, en ella debemos dar un nombre al archivo y seleccionar la ruta en donde lo deseamos guardar.
 
-**OBSERVACIÓN: Notaste que la extensión del archivo es .csv?  En este punto, realiza una investigación sobre este tipo de archivos, su significado y utilidad.**
+**OBSERVACIÓN: Notaste que la extensión del archivo es .csv?  En este punto, realiza una investigación sobre este tipo de archivos, su significado y utilidad.** 
+
+Ahora puedes abrir el archivo que guardaste con un programa para hojas de cálculo y toma una captura de pantalla del contenido.
+
+7. Análisis de resultados
+
+Finalmente, haremos un análisis de los datos guardados. Para ello, crea un script en blanco de MATLAB y emplearemos el siguiente código, el cual lee un archivo con extensión .csv y almacena su contenido en variables típicas de MATLAB.
+
+```
+clear all
+close all
+clc
+
+D = csvread('datos.csv'); %reemplaza  datos, por el nombre de tu archivo
+```
