@@ -91,3 +91,8 @@ legend('Real','Lineal')
 Sí todo está correcto debemos obtener una gráfica similar a la siguiente
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/curva_pw.png)
+
+
+***
+
+# ACTIVIDAD
