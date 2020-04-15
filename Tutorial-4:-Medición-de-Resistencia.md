@@ -62,7 +62,7 @@ close all
 clc
 
 D = csvread('datos.csv'); %reemplaza  datos, por el nombre de tu archivo
-```MATLAB
+```
 Ahora, con el siguiente fragmento accederemos al contenido de la variable `D`, el cual tiene tantos renglones y columnas como la hoja de cálculo con la que visualizamos previamente su contenido.
 
 ```
@@ -87,4 +87,4 @@ plot(RX, VABLIN);
 xlabel('RX [Ohms]')
 ylabel('VAB [Volts]')
 legend('Real','Lineal')
-```MATLAB
+```
