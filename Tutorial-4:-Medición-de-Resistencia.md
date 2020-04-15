@@ -21,4 +21,6 @@ Para comprobar los resultados anteriores emplearemos un simulador con interfaz g
 Descargue el simulador [Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/Simulador_PW.zip)
 
 2. Ejecutar el simulador
-Descomprima la carpeta y ejecute el archivo `app1` (cuidado, no confundir con el archivo `app1.prj`)
+Descomprima la carpeta y ejecute el archivo `app1` (cuidado, no confundir con el archivo `app1.prj`). 
+Deberá aparecer una ventana como la siguiente
+
