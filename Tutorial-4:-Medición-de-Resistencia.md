@@ -22,7 +22,7 @@ Descargue el simulador [Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/Si
 
 2. Ejecutar el simulador
 
-Descomprima la carpeta y ejecute el archivo `app1` (cuidado, no confundir con el archivo `app1.prj`). 
+Descomprima la carpeta y ejecute el archivo `app1_exported.m` (hazlo como cuando ejecutas cualquier otro script de matlab). 
 Deberá aparecer una ventana como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/simu.PNG)
 
@@ -49,12 +49,31 @@ Ahora puedes abrir el archivo que guardaste con un programa para hojas de cálcu
 
 7. Análisis de resultados
 
-Finalmente, haremos un análisis de los datos guardados. Para ello, crea un script en blanco de MATLAB y emplearemos el siguiente código, el cual lee un archivo con extensión .csv y almacena su contenido en variables típicas de MATLAB.
+Finalmente, haremos un análisis de los datos guardados. Para ello, crea un script en blanco de MATLAB y emplearemos un código, el cual lee un archivo con extensión .csv y almacena su contenido en variables típicas de MATLAB.
 
+Abriremos el archivo con la función `csvread` y asignaremos todo su contenido en la variable `D`
 ```
 clear all
 close all
 clc
 
 D = csvread('datos.csv'); %reemplaza  datos, por el nombre de tu archivo
+```
+Ahora, con el siguiente fragmento accederemos al contenido de la variable `D`, el cual tiene tantos renglones y columnas como la hoja de cálculo con la que visualizamos previamente su contenido.
+
+```
+%accediendo a las columnas
+%síntaxis (r,c) r: renglones, c: columnas
+% Ejemplo: (:,1) =>  todos los renglones (:), de la primera col (1)
+               
+%Leemos la primera columna 
+Voltaje = D(:,2);   %segunda columna, datos de voltaje
+
+Frecuencia = D(:,3); %tecerca columna, datos de frecuencia
+
+figure
+plot(Voltaje, Frecuencia,'.','Markersize',15);
+xlabel('Voltaje [V]')
+ylabel('Frecuencia [Hz]')
+
 ```
