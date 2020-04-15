@@ -30,3 +30,12 @@ En el panel del lado izquierdo se encuentran los parámetros del puente con los 
 
 4. Cálculo del voltaje de salida como función de la resistencia a medir
 Al presionar el botón `Calcular` en el panel derecho de la venta, se generará la gráfica del voltaje de salida del puente (eje vertical) y la resistencia a medir (eje horizontal).
+
+5. Análisis de las gráficas
+Podemos observar dos curvas, la de color azul corresponde al cálculo del voltaje de salida empleando la ecuación orginal (no lineal) del puente, mientras que en color naranja se observa el voltaje de salida empleando la expresión linealizada.
+**ES IMPORTANTE NOTAR QUE HAY UNA DISCREPANCIA ENTRE LAS MEDICIONES**
+
+6. Guardar datos 
+Una vez que las gráficas se han generado, podemos guardar la información generada. Al dar click sobre el botón `Guardar datos` nos aparecerá una ventana, en ella debemos dar un nombre al archivo y seleccionar la ruta en donde lo deseamos guardar.
+
+**OBSERVACIÓN: Notaste que la extensión del archivo es .csv?  En este punto, realiza una investigación sobre este tipo de archivos, su significado y utilidad.**
