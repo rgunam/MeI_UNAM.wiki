@@ -24,3 +24,9 @@ Descargue el simulador [Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/Si
 Descomprima la carpeta y ejecute el archivo `app1` (cuidado, no confundir con el archivo `app1.prj`). 
 Deberá aparecer una ventana como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/simu.PNG)
+
+3. Introducir los valores del puente de Wheastone para analizar
+En el panel del lado izquierdo se encuentran los parámetros del puente con los que deseamos trabajar. En este caso, debemos colocar los valores planteados en el problema.
+
+4. Cálculo del voltaje de salida como función de la resistencia a medir
+Al presionar el botón `Calcular` en el panel derecho de la venta, se generará la gráfica del voltaje de salida del puente (eje vertical) y la resistencia a medir (eje horizontal).
