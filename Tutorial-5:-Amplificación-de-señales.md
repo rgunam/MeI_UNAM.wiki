@@ -134,3 +134,42 @@ Del resultado podemos hacer la siguiente observación importantes:
 * La señal de salida es idéntica que la señal de entrada.
 
  _Recuerda que aunque el seguidor de voltaje parece ser muy simple, su uso como acoplador de impedancias es fundamental en instrumentación!_
+
+***
+**5. Amplificador Diferencial**
+
+La configuración de un amplificador diferencial y su ecuación se muestran en la siguiente figura. Para simular su funcionamiento requerimos, DOS votlajes de entrada, y además definir la ganancia _K_ mediante dos resistores _R3_ y _R4_. 
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/opamp_dif.PNG)
+
+
+El código MATLAB para el amplificador diferencial y su gráfica es el siguiente
+```MATLAB
+%Simulación de la operación de un amplificador diferencial
+%necesitamos dos señales de entrada
+
+Vi_1 = 0.1*sin(2*pi*f*t); %voltaje senoidal 
+Vi_2 = 0.5*sin(2*pi*f*t); %voltaje senoidal 
+R3 = 100; %[Ohms]
+R4 = 1000; %[Ohms]
+K = (R4/R2); %Cálculo de la ganancia
+Vo = K*(Vi_2 - Vi_1);
+
+figure
+plot(t,Vi_1,'Linewidth',1.5)
+hold on
+plot(t,Vi_2,'Linewidth',1.5)
+plot(t,Vo,'--','Linewidth',1.5)
+xlabel('Tiempo (s)')
+ylabel ('Voltaje (V)')
+legend ('Entrada 1','Entrada 1','Salida')
+```
+Como resultado obtenemos una gráfica como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/diferencial.png)
+
+Del resultado podemos hacer dos observaciones importantes:
+* La señal de salida es 11 veces más grande que la señal de entrada, debido a que la ganancia que seleccionamos fue _K_=11.
+
+* La señal de salida NO está invertida respecto a la entrada, esto es, está en fase con la señal de entrada. 
+
+ _Prueba al amplificador con diferentes valores de ganancia para corroborar su funcionamiento!_
