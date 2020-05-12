@@ -1,0 +1,31 @@
+# Acondicionamiento de señales
+# Amplificadores operacionales
+
+## Lectura previa
+Es importante que antes de comenzar este tutorial hayas leído la presentación sobre **Amplificación de señales** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Amplificadores.pdf)
+
+
+***
+## Ejercicio
+Realizar un programa en MATLAB para simular el funcionamiento de las configuraciones básicas de amplificadores operacionales con la finalidad de observar su desempeño en términos de la señal de entrada y la señal de salida. 
+# Tutorial paso a paso
+1. **Definición de la señal de entrada**
+Como señal de entrada definiremos un voltaje senoidal con amplitud _A_ y frecuencia _f_.
+
+El código MATLAB para definir la señal es el siguiente
+```MATLAB
+clear all
+close all
+clc
+
+%generación de la señal senoidal
+A = 1;    %Amplitud 1 volt
+N = 100; %Número de muestras
+ts = 1e-4; %Periodo de muestreo (intervalo entre puntos) de la señal
+t = [0:ts:ts*(N-1)]; %vector de tiempo
+f = 200; % Frecuencia de la señal (200 Hz)
+
+Vi = A*sin(2*pi*f*t); %voltaje senoidal de entrada
+```
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tf.PNG)
+
