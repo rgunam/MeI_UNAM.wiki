@@ -152,7 +152,7 @@ Vi_1 = 0.1*sin(2*pi*f*t); %voltaje senoidal
 Vi_2 = 0.5*sin(2*pi*f*t); %voltaje senoidal 
 R3 = 100; %[Ohms]
 R4 = 1000; %[Ohms]
-K = (R4/R2); %Cálculo de la ganancia
+K = (R4/R3); %Cálculo de la ganancia
 Vo = K*(Vi_2 - Vi_1);
 
 figure
@@ -168,8 +168,8 @@ Como resultado obtenemos una gráfica como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/diferencial.png)
 
 Del resultado podemos hacer dos observaciones importantes:
-* La señal de salida es 11 veces más grande que la señal de entrada, debido a que la ganancia que seleccionamos fue _K_=11.
+* La señal de salida es 10 veces más grande que la RESTA de las señales de entrada, debido a que la ganancia que seleccionamos fue _K_=10, y la diferencia de las señales de entrada es _Vi2 - V_i1 = 0.4.
 
 * La señal de salida NO está invertida respecto a la entrada, esto es, está en fase con la señal de entrada. 
 
- _Prueba al amplificador con diferentes valores de ganancia para corroborar su funcionamiento!_
+ _Prueba al amplificador con diferentes valores de ganancia y de amplitudes de las señales de entrada para corroborar su funcionamiento!_
