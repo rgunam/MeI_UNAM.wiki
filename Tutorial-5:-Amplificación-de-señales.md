@@ -61,6 +61,45 @@ legend ('Entrada','Salida')
 Lo cual nos dará una gráfica como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/inversor.png)
 
-En la figura podemos hacer dos observaciones importantes
+En la figura podemos hacer dos observaciones importantes:
 * La señal de salida es 10 veces más grande que la señal de entrada, debido a que la ganancia que seleccionamos fue _K_=10.
+
 * La señal de salida está invertida respecto a la entrada, esto es, presenta un desfasmiento de 180°. 
+
+ _Prueba al amplificador con diferentes valores de ganancia para corroborar su funcionamiento!_
+
+
+***
+**3. Amplificador no Inversor**
+
+La configuración de un amplificador no inversor y su ecuación se muestran en la siguiente figura. Para simular su funcionamiento requerimos definir la ganancia _K_ mediante dos resistores _R1_ y _R2_. 
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/opamp_noinv.PNG)
+
+
+El código MATLAB para el amplificador no inversor y su gráfica es el siguiente
+```MATLAB
+%Simulación de la operación de un amplificador NO inversor
+R1 = 100; %[Ohms]
+R2 = 1000; %[Ohms]
+K = 1 + (R2/R1); %Cálculo de la ganancia
+Vo = K*Vi;
+
+figure
+plot(t,Vi,'Linewidth',1.5)
+hold on
+plot(t,Vo,'--','Linewidth',1.5)
+xlabel('Tiempo (s)')
+ylabel ('Voltaje (V)')
+legend ('Entrada','Salida')
+
+```
+Como resultado obtenemos una gráfica como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/noinversor.png)
+
+En la figura podemos hacer dos observaciones importantes:
+* La señal de salida es 10 veces más grande que la señal de entrada, debido a que la ganancia que seleccionamos fue _K_=10.
+
+* La señal de salida está invertida respecto a la entrada, esto es, presenta un desfasmiento de 180°. 
+
+ _Prueba al amplificador con diferentes valores de ganancia para corroborar su funcionamiento!_
