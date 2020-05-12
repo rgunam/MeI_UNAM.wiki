@@ -34,3 +34,25 @@ La configuración de un amplificador inversor se muestra en la siguiente figura.
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/opamp_inv.PNG)
 
+
+El código MATLAB para el amplificador inversor es el siguiente
+```MATLAB
+
+%Simulación de la operación de un amplificador inversor
+R1 = 100; %[Ohms]
+R2 = 1000; %[Ohms]
+K = R2/R1; %Cálculo de la ganancia
+Vo = -K*Vi;
+```
+
+El resultado lo podemos visualizar graficando el voltaje de entrada y el voltaje de salida en una misma figura. Para ello, el código es el siguiente 
+```MATLAB
+figure
+plot(t,Vi,'Linewidth',1.5)
+hold on
+plot(t,Vo,'--','Linewidth',1.5)
+xlabel('Tiempo (s)')
+ylabel ('Voltaje (V)')
+legend ('Entrada','Salida')
+
+```
