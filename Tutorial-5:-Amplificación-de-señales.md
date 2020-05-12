@@ -1,4 +1,3 @@
-# Acondicionamiento de señales
 # Amplificadores operacionales
 
 ## Lectura previa
@@ -8,7 +7,9 @@ Es importante que antes de comenzar este tutorial hayas leído la presentación 
 ***
 ## Ejercicio
 Realizar un programa en MATLAB para simular el funcionamiento de las configuraciones básicas de amplificadores operacionales con la finalidad de observar su desempeño en términos de la señal de entrada y la señal de salida. 
+
 # Tutorial paso a paso
+
 1. **Definición de la señal de entrada**
 Como señal de entrada definiremos un voltaje senoidal con amplitud _A_ y frecuencia _f_.
 
@@ -27,5 +28,9 @@ f = 200; % Frecuencia de la señal (200 Hz)
 
 Vi = A*sin(2*pi*f*t); %voltaje senoidal de entrada
 ```
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tf.PNG)
+
+2. **Amplificador Inversor**
+La configuración de un amplificador inversor se muestra en la siguiente figura. Para simular su funcionamiento requerimos definir la ganancia _K_ mediante dos resistores _R1_ y _R2_. 
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/opamp_inv.PNG)
 
