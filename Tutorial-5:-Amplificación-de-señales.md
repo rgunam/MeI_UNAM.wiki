@@ -56,3 +56,6 @@ ylabel ('Voltaje (V)')
 legend ('Entrada','Salida')
 
 ```
+Lo cual nos dará una gráfica como la siguiente
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/inversor.png)
