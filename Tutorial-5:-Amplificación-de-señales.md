@@ -173,3 +173,19 @@ Del resultado podemos hacer dos observaciones importantes:
 * La señal de salida NO está invertida respecto a la entrada, esto es, está en fase con la señal de entrada. 
 
  _Prueba al amplificador con diferentes valores de ganancia y de amplitudes de las señales de entrada para corroborar su funcionamiento!_
+
+***
+# ACTIVIDAD 7
+Investigar el funcionamiento de dos configuraciones más del amplificador operacional:
+1. AMPLIFICADOR DE INSTRUMENTACIÓN
+
+2. AMPLIFICADOR DE TRANSIMPEDANCIA ó CONVERTIDOR CORRIENTE-VOLTAJE.
+
+En ambos casos, deducir su ecuación característica (voltaje de salida en función de la entrada) a partir del análisis del circuito. Es decir, realizar el análisis completo como en la presentación. 
+Además, deberás investigar cuales son sus aplicaciones más comunes en el área de instrumentación.
+
+Simular el funcionamiento de ambos amplificadores mediante un programa de MATLAB, mostrar el código y las gráficas resultantes.
+
+**Formato de entrega:** Enviar un documento .pdf al correo del profesor.
+
+**Fecha de entrega:** Miércoles 20 de mayo de 2020.
