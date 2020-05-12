@@ -10,7 +10,8 @@ Realizar un programa en MATLAB para simular el funcionamiento de las configuraci
 
 # Tutorial paso a paso
 
-1. **Definición de la señal de entrada**
+**1. Definición de la señal de entrada**
+
 Como señal de entrada definiremos un voltaje senoidal con amplitud _A_ y frecuencia _f_.
 
 El código MATLAB para definir la señal es el siguiente
@@ -29,7 +30,8 @@ f = 200; % Frecuencia de la señal (200 Hz)
 Vi = A*sin(2*pi*f*t); %voltaje senoidal de entrada
 ```
 
-2. **Amplificador Inversor**
+**2. Amplificador Inversor**
+
 La configuración de un amplificador inversor se muestra en la siguiente figura. Para simular su funcionamiento requerimos definir la ganancia _K_ mediante dos resistores _R1_ y _R2_. 
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/opamp_inv.PNG)
@@ -57,5 +59,8 @@ legend ('Entrada','Salida')
 
 ```
 Lo cual nos dará una gráfica como la siguiente
-
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/inversor.png)
+
+En la figura podemos hacer dos observaciones importantes
+* La señal de salida es 10 veces más grande que la señal de entrada, debido a que la ganancia que seleccionamos fue _K_=10.
+* La señal de salida está invertida respecto a la entrada, esto es, presenta un desfasmiento de 180°. 
