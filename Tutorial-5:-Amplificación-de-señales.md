@@ -97,9 +97,40 @@ legend ('Entrada','Salida')
 Como resultado obtenemos una gráfica como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/noinversor.png)
 
-En la figura podemos hacer dos observaciones importantes:
-* La señal de salida es 10 veces más grande que la señal de entrada, debido a que la ganancia que seleccionamos fue _K_=10.
+Del resultado podemos hacer dos observaciones importantes:
+* La señal de salida es 11 veces más grande que la señal de entrada, debido a que la ganancia que seleccionamos fue _K_=11.
 
-* La señal de salida está invertida respecto a la entrada, esto es, presenta un desfasmiento de 180°. 
+* La señal de salida NO está invertida respecto a la entrada, esto es, está en fase con la señal de entrada. 
 
  _Prueba al amplificador con diferentes valores de ganancia para corroborar su funcionamiento!_
+
+***
+**4. Seguidor de voltaje**
+
+La configuración de un amplificador en modo seguidor de voltaje es la siguiente
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/seguidor1.PNG)
+
+
+El código MATLAB para el seguidor de voltaje es
+```MATLAB
+%Simulación de la operación de un amplificador seguidor de voltaje
+K = 1 ; %Cálculo de la ganancia
+Vo = K*Vi;
+
+figure
+plot(t,Vi,'Linewidth',1.5)
+hold on
+plot(t,Vo,'--','Linewidth',1.5)
+xlabel('Tiempo (s)')
+ylabel ('Voltaje (V)')
+legend ('Entrada','Salida')
+
+```
+Como resultado obtenemos una gráfica como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/seguidor.png)
+
+Del resultado podemos hacer la siguiente observación importantes:
+* La señal de salida es idéntica que la señal de entrada.
+
+ _Recuerda que aunque el seguidor de voltaje parece ser muy simple, su uso como acoplador de impedancias es fundamental en instrumentación!_
