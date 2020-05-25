@@ -238,4 +238,18 @@ Y así podemos concluir que nuestro filtro funciono correctamente.
 
 
 ***
-# ACTIVIDAD 7
+# ACTIVIDAD 8
+
+Investigar el funcionamiento de dos configuraciones más del amplificador operacional:
+1. AMPLIFICADOR DE INSTRUMENTACIÓN
+
+2. AMPLIFICADOR DE TRANSIMPEDANCIA ó CONVERTIDOR CORRIENTE-VOLTAJE.
+
+En ambos casos, deducir su ecuación característica (voltaje de salida en función de la entrada) a partir del análisis del circuito. Es decir, realizar el análisis completo como en la presentación. 
+Además, deberás investigar cuales son sus aplicaciones más comunes en el área de instrumentación.
+
+Simular el funcionamiento de ambos amplificadores mediante un programa de MATLAB, mostrar el código y las gráficas resultantes.
+
+**Formato de entrega:** Enviar un documento .pdf al correo del profesor.
+
+**Fecha de entrega:** Miércoles 20 de mayo de 2020.
