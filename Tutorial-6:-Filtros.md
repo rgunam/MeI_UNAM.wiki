@@ -83,7 +83,7 @@ Con la función `butter` obtenemos los coeficientes del polinomio del filtro
 % 'bandpass': pasa banda
 ```
 
-La función `filter` permite aplicar el filtro a la señal de entrada _Vi_ y como resultado nos arroja la señal filtrada `Vo`
+La función `filter` permite aplicar el filtro a la señal de entrada `Vi` y como resultado nos arroja la señal filtrada `Vo`
 
 ```MATLAB
 
@@ -92,3 +92,21 @@ Vo = filter(b_num,a_den,Vi);
 % la finción filter aplica el filtro con coeficientes b_num y a_den a la 
 % señal de entrada Vi
 ```
+
+**4. Gráfica de las señales sin filtrar y filtrada**
+
+```MATLAB
+
+figure
+plot(t,Vi,'Linewidth',1.5)
+hold on
+plot(t,Vo,'--','Linewidth',1.5)
+xlabel('Tiempo (s)')
+ylabel ('Voltaje (V)')
+title ('Filtro pasa bajas')
+legend ('Señal original','Señal filtrada')
+
+```
+
+El resultado del fragmento de código anterior nos debe arrojar una gráfica como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/lp_filter_time.png)
