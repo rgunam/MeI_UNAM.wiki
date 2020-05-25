@@ -62,21 +62,33 @@ fmax = fs/2;
 % la frecuencia normalizada es
 fn = fcorte/fmax;
 
+% de orden 2
+norden= 2;
+
 ```
 
 Con la función `butter` obtenemos los coeficientes del polinomio del filtro
 
 ```MATLAB
 % Consideremos un filtro con aproximación Butterworth
-% de orden 2
-norden= 2;
-
 % la funcion butter devuelve los coeficientes de los polinomios de la
 % función del transferencia del filtro
+
 [b_num,a_den] = butter(norden,fn,'low'); %'low' indica pasa bajas
-[b_num2,a_den2] = butter(norden,fn,'low'); %'low' indica pasa bajas
+
+
 %otras opciones 
 % 'high': pasa altas
 % 'stop': rechaza banda
 % 'bandpass': pasa banda
+```
+
+La función `filter` permite aplicar el filtro a la señal de entrada _Vi_ y como resultado nos arroja la señal filtrada `Vo`
+
+```MATLAB
+
+% Aplicamos el filtro a la señal Vi y tendremos como resultado Vo
+Vo = filter(b_num,a_den,Vi);
+% la finción filter aplica el filtro con coeficientes b_num y a_den a la 
+% señal de entrada Vi
 ```
