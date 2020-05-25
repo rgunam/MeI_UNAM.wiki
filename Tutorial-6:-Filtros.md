@@ -110,3 +110,25 @@ legend ('Señal original','Señal filtrada')
 
 El resultado del fragmento de código anterior nos debe arrojar una gráfica como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/lp_filter_time.png)
+
+En la figura podemos observar como la señal original (azul) está contaminada por ruido. Por el contrario, en la señal filtrada (naranja punteada) el ruido ha disminuido. Esto se debe a que el ruido es una señal de alta frecuencia y nuestro filtro solo deja pasar señales de baja frecuencia (menores de 1000 Hz: frecuencia de corte), y por lo tanto la señal senoidal es la que el filtro deja pasar.
+
+**5. Respuesta en frecuencia del filtro**
+
+Para observar el desempeño del filtro, debemos obtener su respuesta en frecuencia. La cual nos permite corroborar que la banda de paso es la deseada. El código de MATLAB es el siguiente
+```MATLAB
+%Obtenemos la respuesta en frecuencia del filtro con la 
+% función freqz 
+% G guarda el valor de la función de transferencia 
+% frec guarda el vector de frecuencias
+[G,frec] = freqz(b_num,a_den,N,fs);
+
+figure
+semilogx(frec,abs(G),'k','LineWidth',1.5)
+xlabel('Frecuencia (Hz)')
+ylabel('Magnitud |G(j\omega)|')
+```
+
+El resultado del código anterior nos debe arrojar un diagrama de Bode como el siguiente
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/lp_filter.png)
