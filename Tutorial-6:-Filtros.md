@@ -132,3 +132,5 @@ ylabel('Magnitud |G(j\omega)|')
 El resultado del código anterior nos debe arrojar un diagrama de Bode como el siguiente
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/lp_filter.png)
+
+En el diagrama podemos observar mediante un `Data tip` que la frecuencia de corte corresponde a la deseada, 1000 Hz. Lo podemos saber porque la frecuencia de corte corresponde a 1/sqrt(2)  = 0.7071 de la señal (Pag. 23 de la presentación).
