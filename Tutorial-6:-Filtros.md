@@ -232,4 +232,10 @@ El resultado del código anterior nos debe arrojar un diagrama de Bode como el s
 
 En el diagrama podemos observar mediante un `Data tip` que la frecuencia de corte corresponde a la deseada, 1000 Hz. Lo podemos saber porque la frecuencia de corte corresponde a 1/sqrt(2)  = 0.7071 de la señal (Pag. 30 de la presentación).
 Y así podemos concluir que nuestro filtro funciono correctamente.
+
+
 **OBSERVA COMO ES QUE AHORA EL DIAGRAMA DE BODE ES OPUESTO AL FILTRO PASA BAJAS, EN BAJAS FRECUENCIAS LA MAGNITUD DE LA FUNCIÓN DE TRANSFERENCIA ES 0 Y EN ALTAS FRECUENCIAS IGUAL A 1**.
+
+
+***
+# ACTIVIDAD 7
