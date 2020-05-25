@@ -11,7 +11,7 @@ Realizar un programa en MATLAB para diseñar, analizar y observar el funcionamie
 El objetivo del programa es generar una señal senoidal contaminada por ruido de alta frecuencia, la señal será filtadra y podremos observar cual es el efecto del filtro sobre la senoidal, así como la respuesta en frecuencia (Diagrama de Bode) del filtro.
 
 # Tutorial paso a paso
-
+## **FILTRO PASA BAJAS**
 **1. Definición de la señal de entrada**
 
 Como señal de entrada definiremos un voltaje senoidal con amplitud _A_ y frecuencia _f_.
@@ -134,3 +134,79 @@ El resultado del código anterior nos debe arrojar un diagrama de Bode como el s
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/lp_filter.png)
 
 En el diagrama podemos observar mediante un `Data tip` que la frecuencia de corte corresponde a la deseada, 1000 Hz. Lo podemos saber porque la frecuencia de corte corresponde a 1/sqrt(2)  = 0.7071 de la señal (Pag. 23 de la presentación).
+Y así podemos concluir que nuestro filtro funciono correctamente.
+
+
+***
+
+## **FILTRO PASA ALTAS**
+
+Ahora diseñaremos un filtro muy similar, con aproximación Butterworth, de segundo orden y frecuencia de corte de 1000 Hz, pero está vez será de tipo **PASA ALTAS**. Es decir, solo pasarán las señales con frecuencia mayor a 1000 Hz.
+
+_Nota: El código para generar la señal senoidal y la señal de ruido es el mismo. Por lo que mostraremos solo el código del diseño y análisis del filtro_
+
+**1. Diseño y análisis del filtro**
+```MATLAB
+% Diseño del fitro
+% IMPORTANTE]= La frecuencia de corte debe estar 
+% normalizada: fn=fcorte/fmax
+
+% definimos la frecuencia de corte 
+% queremos que solo pasen las señales MAYORES a 1000 Hz
+% para así atenuar ("eliminar") al ruido
+fcorte = 1000;  %1000 Hz
+
+% definimos la frecuencia de muestrreo fs=1/ts
+fs=1/ts;
+
+% definimos la frecuencia maxima dada pro
+fmax = fs/2;
+
+% la frecuencia normalizada es
+fn = fcorte/fmax;
+
+% Consideremos un filtro con aproximación Butterworth
+% de orden 2
+norden= 2;
+```
+Con la función `butter` obtenemos los coeficientes del polinomio del filtro
+
+```MATLAB
+% Consideremos un filtro con aproximación Butterworth
+% la funcion butter devuelve los coeficientes de los polinomios de la
+% función del transferencia del filtro
+
+[b_num,a_den] = butter(norden,fn,'high'); %'high' indica pasa altas
+
+
+```
+
+La función `filter` permite aplicar el filtro a la señal de entrada `Vi` y como resultado nos arroja la señal filtrada `Vo`
+
+```MATLAB
+
+% Aplicamos el filtro a la señal Vi y tendremos como resultado Vo
+Vo = filter(b_num,a_den,Vi);
+% la función filter aplica el filtro con coeficientes b_num y a_den a la 
+% señal de entrada Vi
+```
+
+**2. Gráfica de las señales sin filtrar y filtrada**
+
+```MATLAB
+
+figure
+plot(t,Vi,'Linewidth',1.5)
+hold on
+plot(t,Vo,'--','Linewidth',1.5)
+xlabel('Tiempo (s)')
+ylabel ('Voltaje (V)')
+title ('Filtro pasa bajas')
+legend ('Señal original','Señal filtrada')
+
+```
+
+El resultado del fragmento de código anterior nos debe arrojar una gráfica como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/hp_filter_time.png)
+
+En la figura podemos observar como la señal original (azul) está contaminada por ruido. Por el contrario, en la señal filtrada (naranja punteada) el ruido ha disminuido. Esto se debe a que el ruido es una señal de alta frecuencia y nuestro filtro solo deja pasar señales de baja frecuencia (menores de 1000 Hz: frecuencia de corte), y por lo tanto la señal senoidal es la que el filtro deja pasar.
