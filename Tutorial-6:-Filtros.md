@@ -39,3 +39,44 @@ nv = 0.1*randn(1,N);
 Vi = nv + V;
 
 ```
+
+**3. Diseño del filtro**
+Diseñaremos un filtro **PASA BAJAS** con frecuencia de corte en 1000 Hz, utilizando una aproximación Butterworth (`butter`) de segundo orden.
+
+```MATLAB
+% Diseño del fitro
+% IMPORTANTE]= La frecuencia de corte debe estar 
+% normalizada: fn=fcorte/fmax
+
+% definimos la frecuencia de corte 
+% queremos que solo pasen las señales menores a 1000 Hz
+% para así atenuar ("eliminar") al ruido
+fcorte = 1000;  %1000 Hz
+
+% definimos la frecuencia de muestrreo fs=1/ts
+fs=1/ts;
+
+% definimos la frecuencia maxima dada por
+fmax = fs/2;
+
+% la frecuencia normalizada es
+fn = fcorte/fmax;
+
+```
+
+Con la función `butter` obtenemos los coeficientes del polinomio del filtro
+
+```MATLAB
+% Consideremos un filtro con aproximación Butterworth
+% de orden 2
+norden= 2;
+
+% la funcion butter devuelve los coeficientes de los polinomios de la
+% función del transferencia del filtro
+[b_num,a_den] = butter(norden,fn,'low'); %'low' indica pasa bajas
+[b_num2,a_den2] = butter(norden,fn,'low'); %'low' indica pasa bajas
+%otras opciones 
+% 'high': pasa altas
+% 'stop': rechaza banda
+% 'bandpass': pasa banda
+```
