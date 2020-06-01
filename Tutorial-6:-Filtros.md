@@ -244,7 +244,7 @@ Un sistema de instrumentación procesa una señal senoidal de 500 Hz y 10 volts 
 
 1. Periodo de muestreo `ts=1e-4` y `N=500` muestras.
 
-2. Un filtro rechaza banda de orden 8 con frecuencias de corte de 50 Hz y 70 Hz para eliminar la señal de 60 Hz.
+2. Un filtro rechaza banda de **orden 2** con frecuencias de corte de 50 Hz y 70 Hz para eliminar la señal de 60 Hz.
 
 3. La salida del filtro anterior, deberá entrar a un filtro paso bajas de orden 10 y frecuencia de corte necesaria para eliminar la señal de 1.5 kHz, de tal forma que solo pase la señal de 500 Hz. 
 
