@@ -242,13 +242,15 @@ Y así podemos concluir que nuestro filtro funciono correctamente.
 
 Un sistema de instrumentación procesa una señal senoidal de 500 Hz y 10 volts pico-pico proveniente de un sensor piezoeléctrico. Derivado del acondicionamiento de la señal, se añaden, una señal de ruido de baja frecuencia 60 Hz con amplitud de 5 Volts pico-pico y una señal de alta frecuencia de 1.5 kHz de 1 volt pico-pico. Así la señal total es la suma de las 3 señales anteriores, la de interés a 500 Hz, y dos señales de ruido, 60 Hz y 1.5 kHz. Diseñar una etapa de filtrado con las siguientes características:
 
-1. Un filtro rechaza banda de orden 8 con frecuencias de corte de 50 Hz y 70 Hz para eliminar la señal de 60 Hz.
+1. Periodo de muestreo `ts=1e-4` y `N=500` muestras.
 
-2. La salida del filtro anterior, deberá entrar a un filtro paso bajas de orden 10 y frecuencia de corte necesaria para eliminar la señal de 1.5 kHz, de tal forma que solo pase la señal de 500 Hz. 
+2. Un filtro rechaza banda de orden 8 con frecuencias de corte de 50 Hz y 70 Hz para eliminar la señal de 60 Hz.
+
+3. La salida del filtro anterior, deberá entrar a un filtro paso bajas de orden 10 y frecuencia de corte necesaria para eliminar la señal de 1.5 kHz, de tal forma que solo pase la señal de 500 Hz. 
 
 _Nota: Deberás seleccionar la frecuencia de corte de acuerdo con lo estudiado previamente._
 
-3. La salida del filtro del **inciso 1**, deberá entrar a un filtro paso altas de orden 10 y frecuencia de corte necesaria para eliminar la señal de 500 Hz, de tal forma que solo pase la señal de 1.5 kHz. 
+4. La salida del filtro del **inciso 1**, deberá entrar a un filtro paso altas de orden 10 y frecuencia de corte necesaria para eliminar la señal de 500 Hz, de tal forma que solo pase la señal de 1.5 kHz. 
 
 _Nota: Deberás seleccionar la frecuencia de corte de acuerdo con lo estudiado previamente._
 
