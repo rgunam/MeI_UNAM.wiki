@@ -40,3 +40,7 @@ Sí todo estuvo correcto, deberá aparecer la leyenda `Success! Click Next to pr
 * Paso 6: Verificar la conexión
 En la siguiente ventana dar click en el botón `Test connection`, y deberá a aparecer una ventana como la siguiente:
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/test_conn.png)
+
+Dar click en `Next` y posteriormente en `Finish`.
+
+**IMPORTANTE: Si en algún momento queremos repetir este procedimiento, desde la linea de comandos de MATLAB, debemos teclear el comando `arduinosetup`**
