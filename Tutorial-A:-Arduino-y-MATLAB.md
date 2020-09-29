@@ -21,11 +21,22 @@ En la siguiente ventana, `Connect Arduino via USB and choose your connection typ
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/hw_setup_2.png).
 
 **IMPORTANTE**
-* Paso 5: Este paso es fundamental para el correcto funcionamiento. 
+* Paso 5: Configuración del Servidor Arduino
+
+Este paso es fundamental para el correcto funcionamiento ya que establece una conexión entre MATLAB y Arduino, mediante la descarga de un programa a la memoria de este último.
+
 1. En la opción `Choose board`, debes seleccionar el modelo de Arduino que tengas. Por ejemplo UNO, se refiere a Arduino UNO.
 
 2. En la opción `Choose port` debes seleccionar el número del puerto de comunicaciones (COM), que el sistema operativo le asignó a tu tarjeta. 
 Si te parece más de una opción en la lista debes verificar en el administrador de dispositivos de Windows, que puerto se asignó (Click derecho en Inicio - Administrador de Dispositvos - Puertos (COM y LPT). Ahí deberás encontrar `Arduino UNO (COM3)`, por ejemplo.
 
-3. Seleccionar todas las librerías que deberán incluirse en el `server`.
+3. Seleccionar las librerías que deberán incluirse en el `server` como lo muestra la siguiente imagen.
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/arduino_setup.png).
+
+Finalmente, dar click en el botón `Program`.
+
+Sí todo estuvo correcto, deberá aparecer la leyenda `Success! Click Next to procceed`. Y dar click en el botón `Next`.
+
+* Paso 6: Verificar la conexión
+En la siguiente ventana dar click en el botón `Test connection`, y deberá a aparecer una ventana como la siguiente:
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/test_conn.png)
