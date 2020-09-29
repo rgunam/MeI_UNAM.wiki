@@ -13,4 +13,19 @@ Casi al final de la instalación, aparecerá la siguiente leyenda `Your Hardware
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/arduino_driver.png)
 
+* Paso 4: Asimismo, deberás aceptar la configuración `Arduino Hardware Setup`, para ello asegurate que tu arduino se encuentre conectado mediante el cable USB a la computadora, seleccionar la opción `Yes` y dar click en `Next`.
 
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/hw_setup.png)
+
+En la siguiente ventana, `Connect Arduino via USB and choose your connection type`,selecciona la opción USB y da click en `Next`.
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/hw_setup_2.png).
+
+**IMPORTANTE**
+* Paso 5: Este paso es fundamental para el correcto funcionamiento. 
+1. En la opción `Choose board`, debes seleccionar el modelo de Arduino que tengas. Por ejemplo UNO, se refiere a Arduino UNO.
+
+2. En la opción `Choose port` debes seleccionar el número del puerto de comunicaciones (COM), que el sistema operativo le asignó a tu tarjeta. 
+Si te parece más de una opción en la lista debes verificar en el administrador de dispositivos de Windows, que puerto se asignó (Click derecho en Inicio - Administrador de Dispositvos - Puertos (COM y LPT). Ahí deberás encontrar `Arduino UNO (COM3)`, por ejemplo.
+
+3. Seleccionar todas las librerías que deberán incluirse en el `server`.
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/arduino_setup.png).
