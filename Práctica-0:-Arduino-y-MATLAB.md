@@ -44,3 +44,11 @@ En la siguiente ventana dar click en el botón `Test connection`, y deberá a ap
 Dar click en `Next` y posteriormente en `Finish`.
 
 **IMPORTANTE: Si en algún momento queremos repetir este procedimiento, desde la linea de comandos de MATLAB, debemos teclear el comando `arduinosetup`**
+
+***
+
+# ACTIVIDAD
+
+SIMULINKes un ambiente de programación mediante bloques, asociado a MATLAB. De forma similar a la instalación del complemento de ARDUINO-MATLAB, esta vez realice el procedimiento para instalar el complemento de Arduino para SIMULINK. 
+
+**Entregable**: Realice un video-tutorial con menos de 5 minutos de duración para explicar el proceso de instalación y configuración.
