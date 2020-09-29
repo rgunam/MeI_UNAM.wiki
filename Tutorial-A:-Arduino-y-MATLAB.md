@@ -10,6 +10,6 @@ Se descargará un archivo llamado `arduinoio.mlpkginstall`
 Casi al final de la instalación, aparecerá la siguiente leyenda `Your Hardware Support Package requires configuration`, dar click en `Install Now` y abrirá una nueva ventana.
 
 * Paso 3: Instalación de controladores o _drivers_. Dado que Arduino es hardware externo, es necesario instalar los drivers asociados. En la ventana Arduino USB Driver Installation, activar la casilla `Enable installation of Arduino USB Driver` y dar click en `Next`.
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/arduino_driver.PNG)
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/arduino_driver.png)
 
 
