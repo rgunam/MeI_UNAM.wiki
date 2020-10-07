@@ -39,9 +39,26 @@ Deberá aparecer una ventana con una gráfica como la siguiente
 En donde se puede apreciar que la amplitud máxima de la señal es +-6 (eje vertical) y hay 1000 muestras (eje horizontal).
 
 **Paso 4: Análisis de la secuencia aleatoria** 
+
+Para realizar el análisis, emplearemos la función `fitdist` de MATLAB, la cual realizará el ajuste de los datos en la señal `y` a una función de densidad de probabilidad (PDF). En este caso, la PDF será 'Normal', y el resultado será guardado en la variable `params`.
+
 ```MATLAB
 %Análisis de la secuencia aleatoria con la función fitdist
 %devuelve los valores de la PDF que se ajustan a la secuencia
 %de datos aleatorios
 params=fitdist(y,'Normal');
 ```
+
+**Paso 4: Imprimimos los resultados en la consola** 
+
+La variable `params` almacena el resultado de los parámetros al realizar el ajuste, por lo que dicha variable tiene asociados los objetos `mu` (valor medio) y `sigma` (desviación estándar), de la señal aleatoria `y`.
+
+Para imprimir dichas variables, es necesario el siguiente fragmento de código
+%Imprime el valor medio
+media = params.mu; %guardamos el objeto mu de params en la variable media
+desv  = params.sigma; %guardamos el objeto sigma de params en la variable desv
+sprintf('El valor medio es %d:',media)
+
+%Imprime la desviación estándat
+sprintf('La desviación estándar es %d:',desv)
+
