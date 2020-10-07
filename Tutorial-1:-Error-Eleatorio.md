@@ -82,3 +82,5 @@ pd=histfit(y,bins,'Uniform');
 Así, obtendremos una gráfica como la siguiente 
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/hist_randn.png)
+
+En donde podemos observar 10 barras en el histograma, y en rojo la PDF Gaussiana que mejor se ajusta.
