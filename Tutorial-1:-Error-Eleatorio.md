@@ -7,6 +7,7 @@ Es importante que antes de comenzar este tutorial hayas leído la presentación 
 Generación de señales aleatorias en MATLAB
 
 **Paso 1: Definición de parámetros de la señal** 
+
 Definiremos una señal con `N` muestras y amplitud `A` de 2 volts.
 
 ```MATLAB
@@ -15,6 +16,7 @@ A=2; %amplitud de la señal de ruido
 ```
 
 **Paso 2: Generación de la señal que contiene números aleatorios** 
+
 La señal de aleatoria se llamará `y`, la cual contendrá números aleatorios distribuidos normalmente. Para ello, usamos la función `randn(N,1)`.
 
 
