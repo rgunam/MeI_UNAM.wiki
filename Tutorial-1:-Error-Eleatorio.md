@@ -3,4 +3,22 @@
 ## Lectura previa
 Es importante que antes de comenzar este tutorial hayas leído la presentación sobre **Caracterización Dinámica** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Tutorial_Error_Aleatorio.pdf)
 
-## Ejercicio. 
+## Ejercicio
+Generación de señales aleatorias en MATLAB
+
+**Paso 1: Definición de parámetros de la señal** 
+Definiremos una señal con `N` muestras y amplitud `A` de 2 volts.
+
+```
+N=1000; %Número de muestras
+A=2; %amplitud de la señal de ruido
+```MATLAB
+
+**Paso 2: Generación de la señal que contiene números aleatorios** 
+La señal de aleatoria se llamará `y`, la cual contendrá números aleatorios distribuidos normalmente. Para ello, usamos la función `randn(N,1)`.
+
+```
+y=A*randn(N,1); %genera una secuencia de N números aleatorios 
+                  %con distribución normal
+```MATLAB
+
