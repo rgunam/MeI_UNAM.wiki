@@ -25,3 +25,17 @@ y=A*randn(N,1); %genera una secuencia de N números aleatorios
                   %con distribución normal
 ```
 
+**Paso 3: Graficamos la señal para observar su comportamiento** 
+```MATLAB
+%gráfica de la secuencia
+figure
+plot(y)
+```
+
+**Paso 4: Análisis de la secuencia aleatoria** 
+```MATLAB
+%Análisis de la secuencia aleatoria con la función fitdist
+%devuelve los valores de la PDF que se ajustan a la secuencia
+%de datos aleatorios
+params=fitdist(y,'Normal');
+```
