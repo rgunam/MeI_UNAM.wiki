@@ -32,6 +32,12 @@ figure
 plot(y)
 ```
 
+Deberá aparecer una ventana con una gráfica como la siguiente 
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/randn_signal.png)
+
+En donde se puede apreciar que la amplitud máxima de la señal es +-6 (eje vertical) y hay 1000 muestras (eje horizontal).
+
 **Paso 4: Análisis de la secuencia aleatoria** 
 ```MATLAB
 %Análisis de la secuencia aleatoria con la función fitdist
