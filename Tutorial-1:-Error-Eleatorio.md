@@ -84,3 +84,14 @@ Así, obtendremos una gráfica como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/hist_randn.png)
 
 En donde podemos observar 10 barras en el histograma, y en rojo la PDF Gaussiana que mejor se ajusta.
+
+***
+# ACTIVIDAD
+1. Realice un script en MATLAB que verifique los resultados obtenidos en las gráficas del tutorial.
+2. Investigue la diferencia entre las funciones `rand` y `randn` de MATLAB.
+3. Modifique el programa para que esté considere `N=21000` muestras y una ampltiud de 10 para dos secuencias, una con distribución normal y otra con distribución uniforme.
+4. Para ambas secuencias, obtenga el cálculo de los valores $\sigma$ y $\mu$. 
+5. Obtenga el histograma de ambas secuencias, considerando 50 bins. 
+
+
+### Fecha de entrega: Lunes 19 de octubre de 2020.
