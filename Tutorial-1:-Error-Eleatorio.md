@@ -17,8 +17,9 @@ A=2; %amplitud de la señal de ruido
 **Paso 2: Generación de la señal que contiene números aleatorios** 
 La señal de aleatoria se llamará `y`, la cual contendrá números aleatorios distribuidos normalmente. Para ello, usamos la función `randn(N,1)`.
 
-```
+
+```MATLAB
 y=A*randn(N,1); %genera una secuencia de N números aleatorios 
                   %con distribución normal
-```MATLAB
+```
 
