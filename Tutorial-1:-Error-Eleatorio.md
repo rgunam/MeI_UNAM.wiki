@@ -49,11 +49,13 @@ Para realizar el análisis, emplearemos la función `fitdist` de MATLAB, la cual
 params=fitdist(y,'Normal');
 ```
 
-**Paso 4: Imprimimos los resultados en la consola** 
+**Paso 5: Imprimimos los resultados en la consola** 
 
 La variable `params` almacena el resultado de los parámetros al realizar el ajuste, por lo que dicha variable tiene asociados los objetos `mu` (valor medio) y `sigma` (desviación estándar), de la señal aleatoria `y`.
 
 Para imprimir dichas variables, es necesario el siguiente fragmento de código
+
+```MATLAB
 %Imprime el valor medio
 media = params.mu; %guardamos el objeto mu de params en la variable media
 desv  = params.sigma; %guardamos el objeto sigma de params en la variable desv
@@ -61,4 +63,22 @@ sprintf('El valor medio es %d:',media)
 
 %Imprime la desviación estándat
 sprintf('La desviación estándar es %d:',desv)
+```
 
+**Paso 5: Histograma** 
+
+Finalmente, y dado que es importante analizar estadísticamente al error aleatorio, graficamos el histograma asociada a la variable `y`.
+A las barras de un histograma se les denomina _bins_, por lo que debemos definir cuantos _bins_ tendrá nuestro histograma.
+
+```MATLAB
+%Generación del histograma de la secuencia de números aleatorio
+bins=10; %Divisiones del número total de muestras: N/bins
+
+%gráfica del histograma y la PDF juntas
+figure
+pd=histfit(y,bins,'Uniform');
+```
+
+Así, obtendremos una gráfica como la siguiente 
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/hist_randn.png)
