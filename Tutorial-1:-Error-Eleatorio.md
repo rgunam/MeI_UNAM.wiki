@@ -1,7 +1,7 @@
 # Análisis del error aleatorio en los sistemas de instrumentación
 
 ## Lectura previa
-Es importante que antes de comenzar este tutorial hayas leído la presentación sobre **Caracterización Dinámica** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Tutorial_Error_Aleatorio.pdf)
+Es importante que antes de comenzar este tutorial hayas leído el documento sobre **Análisis del error aleatorio** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Tutorial_Error_Aleatorio.pdf)
 
 ## Ejercicio
 Generación de señales aleatorias en MATLAB
@@ -94,5 +94,6 @@ En donde podemos observar 10 barras en el histograma, y en rojo la PDF Gaussiana
    ***IMPORANTE**: La distribución uniforme no puede ajustarse a una función puesto que no tiene como variables independientes a `sigma` y `mu`. El calculo para dicha secuencia deberá hacerse con las funciones `mean` y `std` de MATLAB.
 5. Obtenga el histograma de ambas secuencias, considerando 50 bins.
 
+**Los resultados de los puntos solicitados en la actividad, así como las observaciones y conclusiones obtenidas, deberán entregarse en un documento pdf a través de la plataforma Teams.**
 
 ### Fecha de entrega: Lunes 19 de octubre de 2020.
