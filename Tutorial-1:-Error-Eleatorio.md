@@ -90,7 +90,7 @@ En donde podemos observar 10 barras en el histograma, y en rojo la PDF Gaussiana
 1. Realice un script en MATLAB que verifique los resultados obtenidos en las gráficas del tutorial.
 2. Investigue la diferencia entre las funciones `rand` y `randn` de MATLAB.
 3. Modifique el programa para que esté considere `N=21000` muestras y una ampltiud de 10 para dos secuencias, una con distribución normal y otra con distribución uniforme.
-4. Para ambas secuencias, obtenga el cálculo de los valores $\sigma$ y $\mu$. 
+4. Para ambas secuencias, obtenga el cálculo de los valores `sigma` y `mu`. 
    ***IMPORANTE**: La distribución uniforme no puede ajustarse a una función puesto que no tiene como variables independientes a `sigma` y `mu`. El calculo para dicha secuencia deberá hacerse con las funciones `mean` y `std` de MATLAB.
 5. Obtenga el histograma de ambas secuencias, considerando 50 bins.
 
