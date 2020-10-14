@@ -17,3 +17,4 @@ El alumno implementará de forma práctica el problema de estimación del valor 
 
 La figura siguiente muestra un circuito divisor de voltaje, con una fuente _Vi_, un resistor de valor desconocido _R_ y un resistor de valor conocido _Rs_, también llamado _Resistor Shunt_.
 
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/divisor.png)
