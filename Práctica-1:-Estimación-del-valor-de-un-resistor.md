@@ -19,9 +19,14 @@ La figura siguiente muestra un circuito divisor de voltaje, con una fuente _Vi_,
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/divisor.png)
 
-En donde, de acuerdo con la ley de voltajes de Kirchoff tenemos que ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/lk.png)
+En donde, de acuerdo con la ley de voltajes de Kirchoff tenemos que
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/lk.png)
 
 Sin embargo, la corriente _I_ que fluye por ambos resistores. Sí medimos el voltaje _V2_ y conocemos el valor de _Rs_ entonces sustituimos la expresión de _I_ en la segunda ecuación anterior para obtener a _V2_ de la siguiente manera
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/analisis.png)
 
+Finalmente, despejamos a la resistencia incógnita _R_ y obtenemos un modelo para estimar su valor
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/estimR.png)
