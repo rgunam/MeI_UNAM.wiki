@@ -30,3 +30,10 @@ Sin embargo, la corriente _I_ que fluye por ambos resistores. Sí medimos el vol
 Finalmente, despejamos a la resistencia incógnita _R_ y obtenemos un modelo para estimar su valor
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/esimR.png)
+
+**Paso 2**: Construcción del circuito
+
+Procedemos a armar el circuito del diagrama anterior usando los materiales necesarios y con el apoyo de la siguiente figura.
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/Practica1_Estimacion_Resistencia.png)
+
