@@ -29,4 +29,4 @@ Sin embargo, la corriente _I_ que fluye por ambos resistores. Sí medimos el vol
 
 Finalmente, despejamos a la resistencia incógnita _R_ y obtenemos un modelo para estimar su valor
 
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/estimR.png)
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/esimR.png)
