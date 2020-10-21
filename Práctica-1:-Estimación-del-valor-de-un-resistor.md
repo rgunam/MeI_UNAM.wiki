@@ -69,3 +69,10 @@ El primero de ellos `R_hat_1`, realiza la estimación tomando el promedio del co
 Mientras que, el segundo `R_hat_2`, realiza la estimación dividiendo el promedio de _V1_ entre el promedio de _V2_
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/r_hat_2.png)
 
+Como resultado, al implementar ambos estimadores, obtendremos una gráfica como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rhat.png)
+
+En donde, claramente, podemos apreciar que existe una discrepancia entre ambos estimadores, siendo ésta debida a un error de sesgo. 
+
+**Reflexión**
+Aunque ambos estimadores parecen tener un comportamiento similar en sus expresiones, su comportamiento experimental no es igual debido a la presencia de errores aleatorios o ruido, lo cual, tiene implica que el tratamiento estadístico de los datos no es indistinto al realizar el cociente de promedios y el promedio de cocientes.
