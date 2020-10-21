@@ -13,7 +13,7 @@ El alumno implementará de forma práctica el problema de estimación del valor 
 ***
 ## Procedimiento
 
-**Paso 1**: Análisis del circuito para estimación de un resistor media un circuito divisor de voltaje.
+### **Paso 1**: Análisis del circuito para estimación de un resistor media un circuito divisor de voltaje.
 
 La figura siguiente muestra un circuito divisor de voltaje, con una fuente _Vi_, un resistor de valor desconocido _R_ y un resistor de valor conocido _Rs_, también llamado _Resistor Shunt_.
 
@@ -31,15 +31,15 @@ Finalmente, despejamos a la resistencia incógnita _R_ y obtenemos un modelo par
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/esimR.png)
 
-**Paso 2**: Construcción del circuito
+### **Paso 2**: Construcción del circuito
 
 Procedemos a armar el circuito del diagrama anterior usando los materiales necesarios y con el apoyo de la siguiente figura.
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/Practica1_Estimacion_Resistencia.png)
 
-**Paso 2**: Programación de Arduino
+### **Paso 3**: Programación de Arduino
 
-Descarga el sketch para Arduino [Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/data/p1_estimacion.ino). El código realiza `N=500` mediciones de los canales analógicos `A0` y `A5` de la tarjeta Arduino, en donde mediremos los voltajes _V1_y _V2_. Finalmente, las `N` lecturas son enviadas a través del puerto UART con el formato `voltaje1,voltaje2`, seguido de un salto de línea.
+Descarga el sketch para Arduino [Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/data/p1_estimacion.ino). El código realiza `N=500` mediciones de los canales analógicos `A0` y `A5` de la tarjeta Arduino, en donde mediremos los voltajes _V1_y _V2_. Finalmente, las `N` lecturas son enviadas a través del puerto UART, hacia la computadora, con el formato `voltaje1,voltaje2`, seguido de un salto de línea.
 Para verificar que el sketch está funcionando correctamente, abriremos el **Monitor Serie ** del IDE de Arduino, 
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/monserie.png)
@@ -47,3 +47,11 @@ Para verificar que el sketch está funcionando correctamente, abriremos el **Mon
 Si todo es correcto, la ventana del monitor serie deberá mostrar los datos de los voltajes medidos con la siguiente estructura
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/serie_volts.png)
+
+### **Paso 4**: Comunicación con MATLAB 
+
+Los datos mostrados en la figura anterior, deberán ahora ser capturados de forma automática con MATLAB. Para ello, es necesario descargar [aquí]([Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/data/p1_estimacion_mlab.m) el script que realiza dicha tarea. (*Antes de continuar cierra la ventana del Monitor Serie del IDE de Arduino)
+El programa realiza la recepción via UART de los `N=500` datos asociados a las lecturas de voltaje que realiza Arduino. En esta ocasion, MATLAB es el encargado de manejar directamente el puerto de comunicaciones `COM` para recibir los datos con estructura `voltaje1,voltaje2`, convertirlos a su formato numérico, graficarlos y realizar la estimación de la resistencia.
+** *NOTA: Es importante verificar que la velocidad de transmisión (115200) sea la misma tanto en Arduino como en MATLAB**
+
+### **Paso 5**: Estimadores propuestos
