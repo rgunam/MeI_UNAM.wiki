@@ -48,10 +48,14 @@ Si todo es correcto, la ventana del monitor serie deberá mostrar los datos de l
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/serie_volts.png)
 
-### **Paso 4**: Comunicación con MATLAB 
+### **Paso 4**: Comunicación con MATLAB e implementación del estimador.  
 
 Los datos mostrados en la figura anterior, deberán ahora ser capturados de forma automática con MATLAB. Para ello, es necesario descargar [aquí]([Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/data/p1_estimacion_mlab.m) el script que realiza dicha tarea. (Antes de continuar cierra la ventana del Monitor Serie del IDE de Arduino)
 El programa realiza la recepción via UART de los `N=500` datos asociados a las lecturas de voltaje que realiza Arduino. En esta ocasion, MATLAB es el encargado de manejar directamente el puerto de comunicaciones `COM` para recibir los datos con estructura `voltaje1,voltaje2`, convertirlos a su formato numérico, graficarlos y realizar la estimación de la resistencia.
+
 ** *NOTA: Es importante verificar que la velocidad de transmisión (115200) sea la misma tanto en Arduino como en MATLAB**
 
-### **Paso 5**: Estimadores propuestos
+Ejecutamos el programa, y después de algunos segundos apareceruna ventana con la gráfica de los voltajes _V1_ y _V2_, tal y como se muestra a continuación
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/v1v2.png)
+
