@@ -37,3 +37,6 @@ Procedemos a armar el circuito del diagrama anterior usando los materiales neces
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/Practica1_Estimacion_Resistencia.png)
 
+**Paso 2**: Programación de Arduino
+
+Descarga el sketch para Arduino aquí. El código del sketch, realiza `N=500` mediciones de los canales analógicos `A0` y `A5` de la tarjeta Arduino, y las envía por el puerto UART, con el formato `voltaje1,voltaje2`
