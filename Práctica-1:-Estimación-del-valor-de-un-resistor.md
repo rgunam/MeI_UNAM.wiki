@@ -39,4 +39,7 @@ Procedemos a armar el circuito del diagrama anterior usando los materiales neces
 
 **Paso 2**: Programación de Arduino
 
-Descarga el sketch para Arduino aquí. El código del sketch, realiza `N=500` mediciones de los canales analógicos `A0` y `A5` de la tarjeta Arduino, y las envía por el puerto UART, con el formato `voltaje1,voltaje2`
+Descarga el sketch para Arduino [Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/data/p1_estimacion.ino). El código realiza `N=500` mediciones de los canales analógicos `A0` y `A5` de la tarjeta Arduino, en donde mediremos los voltajes _V1_y _V2_. Finalmente, las `N` lecturas son enviadas a través del puerto UART con el formato `voltaje1,voltaje2`, seguido de un salto de línea.
+Para verificar que el sketch está funcionando correctamente, abriremos el **Monitor Serie ** del IDE de Arduino, 
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/mon_serie.png)
