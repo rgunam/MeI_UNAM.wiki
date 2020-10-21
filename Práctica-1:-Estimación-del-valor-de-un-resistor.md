@@ -76,3 +76,8 @@ En donde, claramente, podemos apreciar que existe una discrepancia entre ambos e
 
 **Reflexión**
 Aunque ambos estimadores parecen tener un comportamiento similar en sus expresiones, su comportamiento experimental no es igual debido a la presencia de errores aleatorios o ruido, lo cual, tiene implica que el tratamiento estadístico de los datos no es indistinto al realizar el cociente de promedios y el promedio de cocientes.
+
+
+***
+## Actividad
+Elabora un documento .pdf en donde expliques breve y concisamente los códigos de Arduino y MATLAB, usados en esta práctica. Además, mide con un multímetro el valor de la resistencia _R_ y compáralo con los estimadores obtenidos. Elabora una conclusión sobre cual de los dos métodos es el que más aproxima el valor de la resistencia, y justifica tu respuesta.
