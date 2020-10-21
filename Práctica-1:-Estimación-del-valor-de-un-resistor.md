@@ -51,11 +51,21 @@ Si todo es correcto, la ventana del monitor serie deberá mostrar los datos de l
 ### **Paso 4**: Comunicación con MATLAB e implementación del estimador.  
 
 Los datos mostrados en la figura anterior, deberán ahora ser capturados de forma automática con MATLAB. Para ello, es necesario descargar [aquí]([Aquí](https://github.com/rgunam/MeI_UNAM/blob/master/data/p1_estimacion_mlab.m) el script que realiza dicha tarea. (Antes de continuar cierra la ventana del Monitor Serie del IDE de Arduino)
-El programa realiza la recepción via UART de los `N=500` datos asociados a las lecturas de voltaje que realiza Arduino. En esta ocasion, MATLAB es el encargado de manejar directamente el puerto de comunicaciones `COM` para recibir los datos con estructura `voltaje1,voltaje2`, convertirlos a su formato numérico, graficarlos y realizar la estimación de la resistencia.
+El programa realiza la recepción vía UART de los `N=500` datos asociados a las lecturas de voltaje que realiza Arduino. En esta ocasion, MATLAB es el encargado de manejar directamente el puerto de comunicaciones `COM` para recibir los datos con estructura `voltaje1,voltaje2`, convertirlos a su formato numérico, graficarlos y realizar la estimación de la resistencia.
 
 ** *NOTA: Es importante verificar que la velocidad de transmisión (115200) sea la misma tanto en Arduino como en MATLAB**
 
-Ejecutamos el programa, y después de algunos segundos apareceruna ventana con la gráfica de los voltajes _V1_ y _V2_, tal y como se muestra a continuación
+Ejecutamos el programa, y después de algunos segundos aparecerá una ventana con la gráfica de los voltajes _V1_ y _V2_, tal y como se muestra a continuación
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/v1v2.png)
+
+Lo anterior, hace referencia a que MATLAB ha capaz de capturar 500 lecturas de los dos voltajes, y almacenarlas en dos vectores. Con ello, es posible ahora, hacer un sin fin de operaciones. 
+
+Particularmente, nuestro interés está en obtener el valor del resistor _R_, por lo que, en el código implementamos dos variantes.
+
+El primero de ellos `R_hat_1`, realiza la estimación tomando el promedio del cociente entre _V1_ y _V2_
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/r_hat_1.png)
+
+Mientras que, el segundo `R_hat_2`, realiza la estimación dividiendo el promedio de _V1_ entre el promedio de _V2_
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/r_hat_1.png)
 
