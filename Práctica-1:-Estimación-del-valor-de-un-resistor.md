@@ -67,5 +67,5 @@ El primero de ellos `R_hat_1`, realiza la estimación tomando el promedio del co
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/r_hat_1.png)
 
 Mientras que, el segundo `R_hat_2`, realiza la estimación dividiendo el promedio de _V1_ entre el promedio de _V2_
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/r_hat_1.png)
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/r_hat_2.png)
 
