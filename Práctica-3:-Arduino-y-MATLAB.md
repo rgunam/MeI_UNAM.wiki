@@ -49,20 +49,21 @@ Dar click en `Next` y posteriormente en `Finish`.
 ## Un programa simple para probar el funcionamiento
 
 1. Desde la ventana de comandos de MATLAB, creamos un objeto `arduino` con la siguiente sintaxis
-```
-a = arduino('COMX','UNO')
 ```MATLAB
+a = arduino('COMX','UNO')
+```
 
 En donde `X` es el número del puerto COM, y `UNO` es el modelo de la tarjeta. Recuerda que debes verificar el número de puerto y cambiar, sí es necesario, el modelo de la tarjeta que tengas.
 
 Es probable que este proceso requiera de algunos segundos o minutos, MATLAB lo indicará en tal caso con la siguiente leyenda
 
-```
-Updating server code on board Uno (COM3). This may take a few minutes.
 ```MATLAB
+Updating server code on board Uno (COM3). This may take a few minutes.
+```
 
 Finalmente deberán aparecer las propiedades del objeto creado 
-```
+
+```MATLAB
 arduino with properties:
 
                   Port: 'COM3'
@@ -73,10 +74,9 @@ arduino with properties:
    AvailableAnalogPins: {'A0-A5'}
     AvailableI2CBusIDs: [0]
              Libraries: {'I2C', 'SPI', 'Servo'}
-```MATLAB
+```
 
 ***
-
 # ACTIVIDAD
 
 SIMULINKes un ambiente de programación mediante bloques, asociado a MATLAB. De forma similar a la instalación del complemento de ARDUINO-MATLAB, esta vez realice el procedimiento para instalar el complemento de Arduino para SIMULINK. 
