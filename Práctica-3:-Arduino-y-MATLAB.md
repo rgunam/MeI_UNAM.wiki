@@ -99,7 +99,34 @@ Realicemos un programa simple en donde leeremos el voltaje de un potenciómetro 
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/pot_arduino.png)
 
+Una vez armado el circuito anterior, creamos un script de MATLAB con el siguiente contenido
+```MATLAB
+clear all
+close all
+clc
 
+a = arduino('COM3','UNO');
+
+N = 200; %numero de lecturas
+
+t_ini = 1; %tiempo inicial
+
+x=0;
+
+while (t_ini<N) %ciclo para tomar N lecturas
+  voltaje = readVoltage(a,'A0');
+  %toma la lectura del canal A0 de arduino, el resultado es el voltaje
+  %directamente calculado por:
+  %volts = (ADC*5)/1023
+  
+  %esto es para graficar en "tiempo-real"
+  x=[x,voltaje];
+  plot(x)
+  grid on
+  t_ini=t_ini+1; %cada ciclo se incrementa la variable de conteo
+  drawnow
+end
+```
 
 ***
 # ACTIVIDAD
