@@ -128,6 +128,12 @@ while (t_ini<N) %ciclo para tomar N lecturas
 end
 ```
 
+En el código, podemos observar que la función `voltaje = readVoltage(a,'A0');` es la encarga de realizar la lectura del voltaje conectado en la terminal A0. Las demás funciones son propias de MATLAB.
+
+Sí todo salió bien, debe aparecer una figura de MATLAB en donde podemos visualizar las `N` lecturas y su evolución en tiempo real. Por ejemplo, una vez que la figura se abra, podemos girar el potenciometro para observar gráficamente como cambia el voltaje con cada movimiento del cursor del potenciometro. El resultado de dicha acción debe ser similar a la gráfica siguiente:
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/plot_pot.png)
+
 ***
 # ACTIVIDAD
 
