@@ -45,8 +45,7 @@ Dar click en `Next` y posteriormente en `Finish`.
 
 **IMPORTANTE: Si en algún momento queremos repetir este procedimiento, desde la linea de comandos de MATLAB, debemos teclear el comando `arduinosetup`**
 
-***
-## Un programa simple para probar el funcionamiento
+## Probando la Conexión
 
 1. Desde la ventana de comandos de MATLAB, creamos un objeto `arduino` con la siguiente sintaxis
 ```MATLAB
@@ -75,6 +74,31 @@ arduino with properties:
     AvailableI2CBusIDs: [0]
              Libraries: {'I2C', 'SPI', 'Servo'}
 ```
+
+Finalmente podemos conocer las funciones de alto nivel que MATLAB nos ofrece para Arduino, tecleando el comando
+```MATLAB
+methods(a)
+```
+Y nos aparecerá el siguiente listado
+```MATLAB
+Methods for class arduino:
+
+addon              readDigitalPin     shiftRegister      writePWMVoltage    
+configurePin       readVoltage        spidev             
+device             rotaryEncoder      ultrasonic         
+i2cdev             scanI2CBus         writeDigitalPin    
+playTone           servo              writePWMDutyCycle  
+
+Methods of arduino inherited from handle.
+```
+***
+## Nuestro primer programa
+La "ventaja" de establecer la conexión entre MATLAB y Arduino de esta manera, radica en que no es necesario realizar programas independientes para ambas plataforma. En vez de ello, podemos emplear funciones de alto nivel directamente desde MATLAB para trabajar con Arduino.
+
+Realicemos un programa simple en donde leeremos el voltaje de un potenciómetro de acuerdo con el siguiente circuito
+
+
+
 
 ***
 # ACTIVIDAD
