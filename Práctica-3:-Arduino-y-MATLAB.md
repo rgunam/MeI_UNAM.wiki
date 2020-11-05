@@ -46,6 +46,36 @@ Dar click en `Next` y posteriormente en `Finish`.
 **IMPORTANTE: Si en algún momento queremos repetir este procedimiento, desde la linea de comandos de MATLAB, debemos teclear el comando `arduinosetup`**
 
 ***
+## Un programa simple para probar el funcionamiento
+
+1. Desde la ventana de comandos de MATLAB, creamos un objeto `arduino` con la siguiente sintaxis
+```
+a = arduino('COMX','UNO')
+```MATLAB
+
+En donde `X` es el número del puerto COM, y `UNO` es el modelo de la tarjeta. Recuerda que debes verificar el número de puerto y cambiar, sí es necesario, el modelo de la tarjeta que tengas.
+
+Es probable que este proceso requiera de algunos segundos o minutos, MATLAB lo indicará en tal caso con la siguiente leyenda
+
+```
+Updating server code on board Uno (COM3). This may take a few minutes.
+```MATLAB
+
+Finalmente deberán aparecer las propiedades del objeto creado 
+```
+arduino with properties:
+
+                  Port: 'COM3'
+                 Board: 'Uno'
+         AvailablePins: {'D2-D13', 'A0-A5'}
+  AvailableDigitalPins: {'D2-D13', 'A0-A5'}
+      AvailablePWMPins: {'D3', 'D5-D6', 'D9-D11'}
+   AvailableAnalogPins: {'A0-A5'}
+    AvailableI2CBusIDs: [0]
+             Libraries: {'I2C', 'SPI', 'Servo'}
+```MATLAB
+
+***
 
 # ACTIVIDAD
 
