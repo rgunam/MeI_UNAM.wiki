@@ -97,6 +97,7 @@ La "ventaja" de establecer la conexión entre MATLAB y Arduino de esta manera, r
 
 Realicemos un programa simple en donde leeremos el voltaje de un potenciómetro de acuerdo con el siguiente circuito
 
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/pot_arduino.png)
 
 
 
