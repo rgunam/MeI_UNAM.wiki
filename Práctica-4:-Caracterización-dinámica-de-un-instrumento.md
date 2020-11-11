@@ -34,12 +34,12 @@ writeDigitalPin(a,'D8',1);
 voltaje = 0;
 while (t(end) < tFinal)
         tic;
-        voltaje = readVoltage(a, 'A0');
-        t_muestreo = toc;
-        % Registramos el tiempo en el que la mediciÃ³n se realizÃ³
+        voltaje = readVoltage(a, 'A0'); %lectura de voltaje
+        t_muestreo = toc; 
+        % Registramos el tiempo en el que la medicIión se realiza
         t0 = t0 + t_muestreo;
-        y = [y, voltaje];
-        t = [t, t0];
+        y = [y, voltaje]; %guardamos los datos de amplitud (voltaje)
+        t = [t, t0];   %guardamos los datos de tiempo
         i = i + 1;
 end
 
