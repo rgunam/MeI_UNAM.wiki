@@ -10,3 +10,46 @@ Los valores de los elementos del circuito son _R=10k_ y _C=100uF_. Observa que m
 
 Para calcular el valor de la constante de tiempo del circuito RC, emplearemos la siguiente ecuación
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tau.PNG)
+
+
+```MATLAB
+
+clear all
+close all
+clc
+
+a = arduino('COM3','UNO');
+
+
+i = 0; 
+y=0;
+t=0;
+t0=0; %tiempo inicial
+tFinal = 5;
+
+% Señal de entrada de tipo ESCALON
+writeDigitalPin(a,'D8',0);
+pause(5);
+writeDigitalPin(a,'D8',1);
+voltaje = 0;
+while (t(end) < tFinal)
+        tic;
+        voltaje = readVoltage(a, 'A0');
+        t_muestreo = toc;
+        % Registramos el tiempo en el que la mediciÃ³n se realizÃ³
+        t0 = t0 + t_muestreo;
+        y = [y, voltaje];
+        t = [t, t0];
+        i = i + 1;
+end
+
+figure
+plot(t,y)
+grid on
+
+%guardamos los vectores de tiempo "t", y amplitud "y"
+save ('cap_47uF.mat', 't','y'); %cambiar 100uF por el valor del capacitor que se esté
+                     %midiendo
+
+
+```
