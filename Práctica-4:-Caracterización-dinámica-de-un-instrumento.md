@@ -11,6 +11,12 @@ Los valores de los elementos del circuito son _R=10k_ y _C=100uF_. Observa que m
 Para calcular el valor de la constante de tiempo del circuito RC, emplearemos la siguiente ecuación
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tau.PNG)
 
+y de acuerdo con los parámetros del circuito es igual a 1 segundo, teóricamente. Obtenga la constante te tiempo también para dos capacitores más, _C=10uF_ y _C=47uF_.
+
+* Paso 3: Medición la respuesta en el tiempo
+
+De acuerdo con el circuito del sistema a caracterizar, podemos deducir que la dinámica del sistema está dada por la relación entre el voltaje de salida (voltaje del capacitor), y del voltaje de entrada (escalón).
+Para implementar de forma práctica la medición de la respuesta en el tiempo, es entonces necesario medir el voltaje de salida. Para ello, empleando la comunicación entre MATLAB y Arduino (ver [Tutorial](https://github.com/rgunam/MeI_UNAM/wiki/Pr%C3%A1ctica-3:-Arduino-y-MATLAB), escribiremos el siguiente código de MATLAB
 
 ```MATLAB
 
