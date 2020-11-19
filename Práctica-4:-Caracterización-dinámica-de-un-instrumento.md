@@ -52,6 +52,8 @@ end
 figure
 plot(t,y)
 grid on
+xlabel('Voltaje (V)')
+ylabel('Tiempo (s)')
 
 %guardamos los vectores de tiempo "t", y amplitud "y"
 save ('cap_100uF.mat', 't','y'); %cambiar 100uF por el valor del capacitor que se esté
