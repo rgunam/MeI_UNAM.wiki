@@ -61,7 +61,7 @@ save ('cap_100uF.mat', 't','y'); %cambiar 100uF por el valor del capacitor que s
 ```
 
 Como resultado de la ejecución, obtendremos una gráfica similar a la siguiente.
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc_response.jpg)
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc_response.png)
 
 En dicha gráfica podemos observar la evolución del voltaje en el capacitor como función del tiempo. Con ella, podemos obtener un estimado de la constante tiempo, sabiendo que ésta representa el tiempo en que la salida tarda en alcanzar el 63.2% del valor final. 
 En este caso particular, teóricamente tenemos que _Vfinal_ = 5 v, por lo que, _Vtau_ = 5*0.632 = 3.16 V para _tau_= 1 segundo. 
