@@ -58,6 +58,66 @@ ylabel('Tiempo (s)')
 %guardamos los vectores de tiempo "t", y amplitud "y"
 save ('cap_100uF.mat', 't','y'); %cambiar 100uF por el valor del capacitor que se esté
                      %midiendo
+```
+
+Como resultado de la ejecución, obtendremos una gráfica similar a la siguiente.
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc_response.jpg)
+
+En dicha gráfica podemos observar la evolución del voltaje en el capacitor como función del tiempo. Con ella, podemos obtener un estimado de la constante tiempo, sabiendo que ésta representa el tiempo en que la salida tarda en alcanzar el 63.2% del valor final. 
+En este caso particular, teóricamente tenemos que _Vfinal_ = 5 v, por lo que, _Vtau_ = 5*0.632 = 3.16 V para _tau_= 1 segundo. 
+Sin embargo, experimentalmente en la gráfica podemos observar, el valor estimado es _Vtau_= 3.167 V para _tau_= 1.1 segundos. Lo anterior representa un error de 0.1 segundos entre el valor teórico y experimental, debido, precisamente a la incertidumbre de los valores del resistor y el capacitor del circuito.
+
+* Paso 4: Repite el mismo procedimiento del paso 3 para capacitores _C=10uF_ y _C=47uF_. Asimismo, no olvides obtener el valor estimado de la constante de tiempo, y su voltaje asociado.
+
+* Paso 5: Una vez realizadas las mediciones para tres valores distintos de capacitancia, podemos observar su comportamiento de forma conjunta para confirmar que los resultados son los esperados. Para ello, ejecuta el siguiente código de MATLAB
+
+```MATLAB
+%Leemos tres archivos, y los guardamos en las variables SX
+S1 = load('cap_10uF');
+S2 = load('cap_47uF');
+S3 = load('cap_100uF');
+
+%SX tiene almacenados dos vectores: t, y
+
+%Accesamos al contenido de cada SX y guardamos en nuevas variables
+% t -> tiempo
+% y -> amplitud
+t_10uF = S1.t;
+t_47uF = S2.t;
+t_100uF = S3.t;
+
+Vc_10uF = S1.y;
+Vc_47uF = S2.y;
+Vc_100uF = S3.y;
+
+figure
+plot(t_10uF, Vc_10uF)
+hold on
+plot(t_47uF, Vc_47uF)
+plot(t_100uF, Vc_100uF)
+xlabel('Tiempo (s)')
+ylabel('Voltaje (V)')
+grid on
+legend('C=10uF','C=47uF', 'C=100uF')
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Respuestas en el tiempo teóricas
+%Caso 1: C= 100uF y R=10k
+tau_100uF = 1;
+A = 4.9;
+y_100uF = A*(1-exp(-t_100uF./tau));
+
+figure
+plot(t_100uF,y_100uF)
+hold on
+plot(t_100uF,Vc_100uF)
+
+%Caso 2: 
+% Realizar lo mismo que en el caso 1 pero con los datos de la segunda
+% medición (capacitor 2)
 
 
+%Caso 3:
+% Realizar lo mismo que en el caso 1 pero con los datos de la tercera
+% medición (capacitor 3)
 ```
