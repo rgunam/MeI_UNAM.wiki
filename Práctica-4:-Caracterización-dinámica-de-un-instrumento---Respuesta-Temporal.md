@@ -99,8 +99,14 @@ xlabel('Tiempo (s)')
 ylabel('Voltaje (V)')
 grid on
 legend('C=10uF','C=47uF', 'C=100uF')
+```
+Como resultado, obtendremos una gráfica como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc_varios.png)
+En donde, es posible observar que la respuesta temporal depende del valor de la capacitancia. Entre mayor es el valor del capacitor, más grande es la constante de tiempo asociada, por lo que la respuesta exponencial se aprecia mayormente cuando la capacitancia aumenta. 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Lo anterior, es indicativo de que hemos diseñado correctamente nuestro instrumento para medir la respuesta temporal, al menos cualitativamente. Para comprobar cuantitativamente los resultados, ahora compararemos los resultados teóricos con los experimentales, empleando el siguiente fragmento de código.
+
+```MATLAB
 % Respuestas en el tiempo teóricas
 %Caso 1: C= 100uF y R=10k
 tau_100uF = 1;
