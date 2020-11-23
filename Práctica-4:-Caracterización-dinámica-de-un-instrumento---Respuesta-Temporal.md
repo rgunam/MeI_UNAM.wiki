@@ -141,3 +141,12 @@ Así, podemos confirmar que las mediciones proporcionadas por nuestro instrument
 
 ***
 ## Actividad
+Elabora un documento .pdf en donde expliques breve y concisamente los códigos de Arduino y MATLAB, usados en esta práctica. Además, presenta los cálculos de la constante de tiempo y su voltaje asociado para los tres valores de capacitancia que hayas empleado. El documento deberá mostrar cuatro gráficas
+* Respuesta en el tiempo de tres capacitores en una misma figura.
+* Respuesta teórica vs experimental del primer capacitor.
+* Respuesta teórica vs experimental del segundo capacitor.
+* Respuesta teórica vs experimental del tercer capacitor.
+
+Para todos los casos, cada gráfica deberá presentar un breve y concisa discusión sobre las observaciones más importantes.
+
+**Fecha de entrega: Lunes 30 de noviembre de 2020**
