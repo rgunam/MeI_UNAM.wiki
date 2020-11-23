@@ -111,7 +111,7 @@ Lo anterior, es indicativo de que hemos diseñado correctamente nuestro instrume
 %Caso 1: C= 100uF y R=10k
 tau_100uF = 1;
 A = 4.9;
-y_100uF = A*(1-exp(-t_100uF./tau));
+y_100uF = A*(1-exp(-t_100uF./tau_100uF));
 
 figure
 plot(t_100uF,y_100uF)
@@ -127,3 +127,6 @@ plot(t_100uF,Vc_100uF)
 % Realizar lo mismo que en el caso 1 pero con los datos de la tercera
 % medición (capacitor 3)
 ```
+
+En dicho código, solo estamos realizando la comparación con el capacitor de 100uF, de tal forma que el resultado debe ser similar a la siguiente gráfica
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc_teo_exp.png)
