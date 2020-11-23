@@ -101,7 +101,9 @@ grid on
 legend('C=10uF','C=47uF', 'C=100uF')
 ```
 Como resultado, obtendremos una gráfica como la siguiente
+
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc_varios.png)
+
 En donde, es posible observar que la respuesta temporal depende del valor de la capacitancia. Entre mayor es el valor del capacitor, más grande es la constante de tiempo asociada, por lo que la respuesta exponencial se aprecia mayormente cuando la capacitancia aumenta. 
 
 Lo anterior, es indicativo de que hemos diseñado correctamente nuestro instrumento para medir la respuesta temporal, al menos cualitativamente. Para comprobar cuantitativamente los resultados, ahora compararemos los resultados teóricos con los experimentales, empleando el siguiente fragmento de código.
@@ -129,4 +131,13 @@ plot(t_100uF,Vc_100uF)
 ```
 
 En dicho código, solo estamos realizando la comparación con el capacitor de 100uF, de tal forma que el resultado debe ser similar a la siguiente gráfica
+
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc_teo_exp.png)
+
+Así, podemos confirmar que las mediciones proporcionadas por nuestro instrumento, son muy cercanas a los valores calculadas teóricamente. 
+
+* Completa el código para realizar la comparación con los capacitores  _C=10uF_ y _C=47uF_.
+
+
+***
+## Actividad
