@@ -44,6 +44,21 @@ N=T/Ts;   % Numero de muestras por periodo
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/ar.PNG)
 
+5. Configurar el tiempo de ejecución en la barra superior de SIMULINK
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/stop.PNG)
+
+* Paso 5: Ejecución
+
+Para ejecutar el diagrama de bloques sobre nuestra tarjeta Arduino, damos click en `Hardware`-> `Monitor & Tune`
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/run.png)
+
+Este paso puede demorar varios segundos. Primero, obtendremos una ventana sobre el reporte de compilación como la siguiente
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/code_gen.png)
+
+Y posteriormente, observamos que en la parte inferior derecha de la ventana de SIMULINK, el progreso de la ejecución hasta que complete el 100%
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/running.PNG)
+
 En dicha gráfica podemos observar la evolución del voltaje en el capacitor como función del tiempo. Con ella, podemos obtener un estimado de la constante tiempo, sabiendo que ésta representa el tiempo en que la salida tarda en alcanzar el 63.2% del valor final. 
 En este caso particular, teóricamente tenemos que _Vfinal_ = 5 v, por lo que, _Vtau_ = 5*0.632 = 3.16 V para _tau_= 1 segundo. 
 Sin embargo, experimentalmente en la gráfica podemos observar, el valor estimado es _Vtau_= 3.167 V para _tau_= 1.1 segundos. Lo anterior representa un error de 0.1 segundos entre el valor teórico y experimental, debido, precisamente a la incertidumbre de los valores del resistor y el capacitor del circuito.
