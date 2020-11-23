@@ -56,49 +56,35 @@ Para ejecutar el diagrama de bloques sobre nuestra tarjeta Arduino, damos click 
 Este paso puede demorar varios segundos. Primero, obtendremos una ventana sobre el reporte de compilación como la siguiente
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/code_gen.png)
 
-Y posteriormente, observamos que en la parte inferior derecha de la ventana de SIMULINK, el progreso de la ejecución hasta que complete el 100%
+Y posteriormente, observamos que en la parte inferior derecha de la ventana de SIMULINK, el progreso de la ejecución hasta que complete el 100%, correspondiente a los 40 segundos previamente configurados.
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/running.PNG)
 
-En dicha gráfica podemos observar la evolución del voltaje en el capacitor como función del tiempo. Con ella, podemos obtener un estimado de la constante tiempo, sabiendo que ésta representa el tiempo en que la salida tarda en alcanzar el 63.2% del valor final. 
-En este caso particular, teóricamente tenemos que _Vfinal_ = 5 v, por lo que, _Vtau_ = 5*0.632 = 3.16 V para _tau_= 1 segundo. 
-Sin embargo, experimentalmente en la gráfica podemos observar, el valor estimado es _Vtau_= 3.167 V para _tau_= 1.1 segundos. Lo anterior representa un error de 0.1 segundos entre el valor teórico y experimental, debido, precisamente a la incertidumbre de los valores del resistor y el capacitor del circuito.
 
-* Paso 4: Repite el mismo procedimiento del paso 3 para capacitores _C=10uF_ y _C=47uF_. Asimismo, no olvides obtener el valor estimado de la constante de tiempo, y su voltaje asociado.
+* Paso 6: Análisis de las mediciones
 
-* Paso 5: Una vez realizadas las mediciones para tres valores distintos de capacitancia, podemos observar su comportamiento de forma conjunta para confirmar que los resultados son los esperados. Para ello, ejecuta el siguiente código de MATLAB
+Debido a que las señales de entrada _u_ y de salida _y_, fueron exportadas al Workspace de MATLAB durante la ejecución, es posible analizarlas detalladamente en MATLAB. Para ello, el siguiente fragmento de código permite obtener graficas correspondientes para la entrada y salida, respectivamente.
 
 ```MATLAB
-%Leemos tres archivos, y los guardamos en las variables SX
-S1 = load('cap_10uF');
-S2 = load('cap_47uF');
-S3 = load('cap_100uF');
-
-%SX tiene almacenados dos vectores: t, y
-
-%Accesamos al contenido de cada SX y guardamos en nuevas variables
-% t -> tiempo
-% y -> amplitud
-t_10uF = S1.t;
-t_47uF = S2.t;
-t_100uF = S3.t;
-
-Vc_10uF = S1.y;
-Vc_47uF = S2.y;
-Vc_100uF = S3.y;
+tstop=40;
+t=0:Ts:tstop;
 
 figure
-plot(t_10uF, Vc_10uF)
-hold on
-plot(t_47uF, Vc_47uF)
-plot(t_100uF, Vc_100uF)
-xlabel('Tiempo (s)')
-ylabel('Voltaje (V)')
+plot(t,u)
 grid on
-legend('C=10uF','C=47uF', 'C=100uF')
-```
-Como resultado, obtendremos una gráfica como la siguiente
+xlabel('Tiempo (s)')
+ylabel('Voltaje entrada (V')
 
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc_varios.png)
+
+figure
+plot(t,y)
+grid on
+xlabel('Tiempo (s)')
+ylabel('Voltaje salida (V')
+```
+Como resultado, obtendremos las siguientes gráficas
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/input.png)
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/output.png)
 
 En donde, es posible observar que la respuesta temporal depende del valor de la capacitancia. Entre mayor es el valor del capacitor, más grande es la constante de tiempo asociada, por lo que la respuesta exponencial se aprecia mayormente cuando la capacitancia aumenta. 
 
