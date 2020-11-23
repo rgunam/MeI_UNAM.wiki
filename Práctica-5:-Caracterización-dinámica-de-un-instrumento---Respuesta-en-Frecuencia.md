@@ -20,6 +20,20 @@ Para implementar de forma práctica la medición de la respuesta en frecuencia, 
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/sim_arduino.PNG)
 
+En el modelo de SIMULINK podemos observar que el tren de pulsos generado, será aplicado por el pin 8, mientras que el voltaje del capacitor será medido en el pin A0, y que corresponde con el diagrama del circuito.
+
+* Paso 4: Configuración de parámetros
+
+Antes de comenzar con las mediciones, es necesario establecer algunos parámetros para el funcionamiento del instrumento. 
+*  En la línea de comandos de MATLAB, ejecutar las siguientes declaraciones
+
+```MATLAB
+T=4;      % Periodo de la señal cuadrada
+Ts=0.05;  % Tiempo de muestreo
+N=T/Ts;   % Numero de muestras por periodo
+```
+
+
 En dicha gráfica podemos observar la evolución del voltaje en el capacitor como función del tiempo. Con ella, podemos obtener un estimado de la constante tiempo, sabiendo que ésta representa el tiempo en que la salida tarda en alcanzar el 63.2% del valor final. 
 En este caso particular, teóricamente tenemos que _Vfinal_ = 5 v, por lo que, _Vtau_ = 5*0.632 = 3.16 V para _tau_= 1 segundo. 
 Sin embargo, experimentalmente en la gráfica podemos observar, el valor estimado es _Vtau_= 3.167 V para _tau_= 1.1 segundos. Lo anterior representa un error de 0.1 segundos entre el valor teórico y experimental, debido, precisamente a la incertidumbre de los valores del resistor y el capacitor del circuito.
