@@ -25,14 +25,24 @@ En el modelo de SIMULINK podemos observar que el tren de pulsos generado, será 
 * Paso 4: Configuración de parámetros
 
 Antes de comenzar con las mediciones, es necesario establecer algunos parámetros para el funcionamiento del instrumento. 
-*  En la línea de comandos de MATLAB, ejecutar las siguientes declaraciones
+1. En la línea de comandos de MATLAB, ejecutar las siguientes declaraciones para definir el periodo de la señal, el tiempo de muestreo y el número de muestras.
 
 ```MATLAB
 T=4;      % Periodo de la señal cuadrada
 Ts=0.05;  % Tiempo de muestreo
 N=T/Ts;   % Numero de muestras por periodo
 ```
+2. Configurar el bloque de generación de pulsos de acuerdo con la siguiente figura
 
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/pulse.PNG)
+
+3. Configurar el bloque Digital Write de acuerdo con la siguiente figura
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/dw.PNG)
+
+4. Configurar el bloque Analog Read de acuerdo con la siguiente figura
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/ar.PNG)
 
 En dicha gráfica podemos observar la evolución del voltaje en el capacitor como función del tiempo. Con ella, podemos obtener un estimado de la constante tiempo, sabiendo que ésta representa el tiempo en que la salida tarda en alcanzar el 63.2% del valor final. 
 En este caso particular, teóricamente tenemos que _Vfinal_ = 5 v, por lo que, _Vtau_ = 5*0.632 = 3.16 V para _tau_= 1 segundo. 
