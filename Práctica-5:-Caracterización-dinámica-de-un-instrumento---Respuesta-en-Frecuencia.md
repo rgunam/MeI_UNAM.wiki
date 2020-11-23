@@ -86,30 +86,38 @@ Como resultado, obtendremos las siguientes gráficas
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/input.png)
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/output.png)
 
-En donde, es posible observar que la respuesta temporal depende del valor de la capacitancia. Entre mayor es el valor del capacitor, más grande es la constante de tiempo asociada, por lo que la respuesta exponencial se aprecia mayormente cuando la capacitancia aumenta. 
-
-Lo anterior, es indicativo de que hemos diseñado correctamente nuestro instrumento para medir la respuesta temporal, al menos cualitativamente. Para comprobar cuantitativamente los resultados, ahora compararemos los resultados teóricos con los experimentales, empleando el siguiente fragmento de código.
+En donde, es posible observar que la señal de entrada corresponde a un tren de pulsos con periodo T= 4 segundos, mientras que la señal de salida corresponde al voltaje del capacitor. Posteriormente, para obtener la magnitud de la relación salida/entrada, ejecutamos el siguiente código
 
 ```MATLAB
-% Respuestas en el tiempo teóricas
-%Caso 1: C= 100uF y R=10k
-tau_100uF = 1;
-A = 4.9;
-y_100uF = A*(1-exp(-t_100uF./tau_100uF));
+%Trabajamos unicamente con la mitad de 
+%los datos para quitar el transitorio de
+% la señal de salida
+M = length(t);
+t_half= round(M/2);
+y_half =y(t_half:end);
 
-figure
-plot(t_100uF,y_100uF)
-hold on
-plot(t_100uF,Vc_100uF)
+%Obtenemos el voltaje maximo para la salida
+V_max = max(y_half);
 
-%Caso 2: 
-% Realizar lo mismo que en el caso 1 pero con los datos de la segunda
-% medición (capacitor 2)
+%Obtenemos el voltaje mínimo para la salida
+V_min = min(y_half);
 
+%Obtenemos la diferencia entre Vmax y Vmin
+Delta_V = abs(V_max - V_min);
 
-%Caso 3:
-% Realizar lo mismo que en el caso 1 pero con los datos de la tercera
-% medición (capacitor 3)
+%Calculamos la magnitud para la salida
+Mag_Y = Delta_V/2;
+
+%Calculamos la magnitud para la entrada
+Mag_U = 5/2;
+
+%Calculamos la relacion salida/entrada
+G = Mag_Y/Mag_U;
+
+%Obtenemos la magnitud de G en db
+G_db = 20*log10(G) %Anotamos este valor y su correspondiente frecuencia
+frec = 1/4 % en Hertz
+w = 2*pi*frec % en rad/s
 ```
 
 En dicho código, solo estamos realizando la comparación con el capacitor de 100uF, de tal forma que el resultado debe ser similar a la siguiente gráfica
