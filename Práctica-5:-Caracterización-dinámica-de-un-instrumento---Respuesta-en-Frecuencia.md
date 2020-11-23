@@ -116,18 +116,18 @@ G = Mag_Y/Mag_U;
 
 %Obtenemos la magnitud de G en db
 G_db = 20*log10(G) %Anotamos este valor y su correspondiente frecuencia
-frec = 1/4 % en Hertz
+frec = 1/T % en Hertz
 w = 2*pi*frec % en rad/s
 ```
 
-En dicho código, solo estamos realizando la comparación con el capacitor de 100uF, de tal forma que el resultado debe ser similar a la siguiente gráfica
+Con el código anterior, obtenemos como resultado final la magnitud de la relación salida/entrada para una determinada frecuencia.
 
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/rc_teo_exp.png)
+**NOTA: Es importante anotar los valores de `G_db, T, frec y w*`*.
 
-Así, podemos confirmar que las mediciones proporcionadas por nuestro instrumento, son muy cercanas a los valores calculadas teóricamente. 
-
-* Completa el código para realizar la comparación con los capacitores  _C=10uF_ y _C=47uF_.
-
+* Paso 7: Experimento para varias frecuencias
+Hasta el momento, solo hemos realizado el análisis para una sola frecuencia, por lo que, es necesario repetir el experimento (Paso 4 a Paso 6), para distintos valores del periodo de la señal de entrada, con ello estaremos calculando la magnitud salida/entrada en un intervalo de frecuencias, correspondiente al ancho de banda. 
+En la tabla siguiente se muestran los valores para el rango de frecuencias de interés, los cuales debes configurar tanto en SIMULINK y MATLAB para obtener resultados satisfactorios.
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tabla_rf.PNG)
 
 ***
 ## Actividad
