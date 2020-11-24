@@ -120,7 +120,7 @@ frec = 1/T % en Hertz
 w = 2*pi*frec % en rad/s
 ```
 
-Con el código anterior, obtenemos como resultado final la magnitud de la relación salida/entrada para una determinada frecuencia.
+Con el código anterior, obtenemos como resultado final la magnitud de la relación salida/entrada `G_db`para una determinada frecuencia `frec` en Hertz o `w` en rad/s..
 
 **NOTA: Es importante anotar los valores de `G_db, T, frec y w*`*.
 
@@ -128,9 +128,13 @@ Con el código anterior, obtenemos como resultado final la magnitud de la relaci
 Hasta el momento, solo hemos realizado el análisis para una sola frecuencia, por lo que, es necesario repetir el experimento (Paso 4 a Paso 6), para distintos valores del periodo de la señal de entrada, con ello estaremos calculando la magnitud salida/entrada en un intervalo de frecuencias, correspondiente al ancho de banda. 
 En la tabla siguiente se muestran los valores para el rango de frecuencias de interés, los cuales debes configurar tanto en SIMULINK y MATLAB para obtener resultados satisfactorios.
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/tabla_rf.PNG)
+**NOTA: Para cada periodo (frecuencia), es importante anotar los valores de `G_db y frec` en las celdas correspondientes de la tabla anterior*.
 
 ***
 ## Actividad
+Una vez completa la tabla con los valores de las 
+
+
 Elabora un documento .pdf en donde expliques breve y concisamente los códigos de Arduino y MATLAB, usados en esta práctica. Además, presenta los cálculos de la constante de tiempo y su voltaje asociado para los tres valores de capacitancia que hayas empleado. El documento deberá mostrar cuatro gráficas
 * Respuesta en el tiempo de tres capacitores en una misma figura.
 * Respuesta teórica vs experimental del primer capacitor.
