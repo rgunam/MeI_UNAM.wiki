@@ -132,10 +132,33 @@ En la tabla siguiente se muestran los valores para el rango de frecuencias de in
 
 ***
 ## Actividad
-Una vez completa la tabla con los valores de las 
+Una vez completa la tabla para los 14 valores de T, graficar en MATLAB los datos obtenidos e un diagrama de Bode. Para ello, puedes hacer uso del siguiente fragmento de código
+
+```MATLAB
+Magnitud = [valor1, valor2, valor3, ..., valorn]; %cambiar valori i=1...n, por los valores numéricos registrados en la tabla
+w =[w1, w2, w3, ..., wn]; %cambiar el contenido con los valores de w registrados en la tabla
+
+%Calculo teórico de la respuesta en frecuencia de nuestro sistema
+tau = 1; %para R=10 k y C=100uF (cambiar por los valores de tu circuito)
+H = tf(1, [tau 1]);
+[mag, phase, wout] = bode(H); %mag guarda la magnitud
+                              %phs guarda la fase 
+                              %wout el ancho de banda
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%5
+%Compara respuesta en frecuencia teórica vs experimental
+figure
+semilogx(w,Magnitud,'o') %diagrama de Bode con datos experimentales
+hold on
+semilogx(wout,db(mag(:))) %diagrama de Bode teórico
+grid on
+xlabel('Frecuencia (rad/s)')
+ylabel('Magnitud (dB)')
+legend('Teórico','Experimental')
+```
 
 
-Elabora un documento .pdf en donde expliques breve y concisamente los códigos de Arduino y MATLAB, usados en esta práctica. Además, presenta los cálculos de la constante de tiempo y su voltaje asociado para los tres valores de capacitancia que hayas empleado. El documento deberá mostrar cuatro gráficas
+Elabora un documento .pdf en donde expliques breve y concisamente los resultados obtenidos en esta práctica. Además, presenta la tabla completa con los valores de para los 14 valores de Tcálculos de la constante de tiempo y su voltaje asociado para los tres valores de capacitancia que hayas empleado. El documento deberá mostrar cuatro gráficas
 * Respuesta en el tiempo de tres capacitores en una misma figura.
 * Respuesta teórica vs experimental del primer capacitor.
 * Respuesta teórica vs experimental del segundo capacitor.
