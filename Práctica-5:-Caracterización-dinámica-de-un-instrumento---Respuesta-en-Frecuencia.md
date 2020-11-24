@@ -136,7 +136,7 @@ Una vez completa la tabla para los 14 valores de T, graficar en MATLAB los datos
 
 ```MATLAB
 Magnitud = [valor1, valor2, valor3, ..., valorn]; %cambiar valori i=1...n, por los valores numéricos registrados en la tabla
-w =[w1, w2, w3, ..., wn]; %cambiar el contenido con los valores de w registrados en la tabla
+f=[f1, f2, f3, ..., fn]; %cambiar el contenido con los valores de f(Hz) registrados en la tabla
 
 %Calculo teórico de la respuesta en frecuencia de nuestro sistema
 tau = 1; %para R=10 k y C=100uF (cambiar por los valores de tu circuito)
@@ -145,25 +145,18 @@ H = tf(1, [tau 1]);
                               %phs guarda la fase 
                               %wout el ancho de banda
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%5
 %Compara respuesta en frecuencia teórica vs experimental
 figure
-semilogx(w,Magnitud,'o') %diagrama de Bode con datos experimentales
+semilogx(f,Magnitud,'o') %diagrama de Bode con datos experimentales
 hold on
-semilogx(wout,db(mag(:))) %diagrama de Bode teórico
+semilogx(wout/(2*pi),db(mag(:))) %diagrama de Bode teórico
 grid on
-xlabel('Frecuencia (rad/s)')
+xlabel('Frecuencia (Hz)')
 ylabel('Magnitud (dB)')
 legend('Teórico','Experimental')
 ```
 
 
-Elabora un documento .pdf en donde expliques breve y concisamente los resultados obtenidos en esta práctica. Además, presenta la tabla completa con los valores de para los 14 valores de Tcálculos de la constante de tiempo y su voltaje asociado para los tres valores de capacitancia que hayas empleado. El documento deberá mostrar cuatro gráficas
-* Respuesta en el tiempo de tres capacitores en una misma figura.
-* Respuesta teórica vs experimental del primer capacitor.
-* Respuesta teórica vs experimental del segundo capacitor.
-* Respuesta teórica vs experimental del tercer capacitor.
+Elabora un documento .pdf en donde expliques breve y concisamente los resultados obtenidos en esta práctica. Además, presenta la tabla completa con los valores de f (Hz) y G (dB) para los 14 valores de T. Finalmente, muestra el diagrama de Bode que compare los resultados experimentales con los teóricos, y obtén una conclusión sobre el comportamiento de la respuesta en frecuencia en ambos casos.
 
-Para todos los casos, cada gráfica deberá presentar un breve y concisa discusión sobre las observaciones más importantes.
-
-**Fecha de entrega: Lunes 30 de noviembre de 2020**
+**Fecha de entrega: Lunes 7 de diciembre de 2020**
