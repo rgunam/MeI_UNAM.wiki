@@ -81,4 +81,4 @@ Además, obtenga el cálculo de la relación señal a ruido en cada caso. ¿Como
 
 **La entrega deberá hacerse en un documento .pdf enviándola al correo del profesor con asunto ACTIVIDAD 3 MeI 2020-2**
 
-**FECHA DE ENTREGA: Viernes 3 de abril de 2020** 
+**FECHA DE ENTREGA: Miércoles 9 de diciembre de 2020** 
