@@ -1,6 +1,7 @@
 # Termómetro Digital
 
-## Objetivo: Diseñar y poner en funcionamiento un termómetro digital con base en un termistor. Desarrollar una interfaz en MATLAB para graficar de forma continua la temperatura sensada por el instrumento.
+## Objetivo: 
+Diseñar y poner en funcionamiento un termómetro digital con base en un termistor. Desarrollar una interfaz en MATLAB para graficar de forma continua la temperatura sensada por el instrumento.
 
 ***
 ## Actividad Previa: Investigar:
