@@ -84,4 +84,17 @@ end
 
 ```
 
-### Paso 4: Lectura de datos con MATLAB
+### Paso 4: Pruebas de funcionamiento.
+
+Para probar que el termómetro funcione correctamente, basta con comparar las lecturas de nuestro dispositivo con las de uno de referencia. Además, puedes incrementar la temperatura del sensor frotando su superficie con las llemas de los dedos. 
+
+
+***
+## ACTIVIDAD
+
+1. Responder breve y concisamente las preguntas de la actividad previa.
+2. Completar correctamente el código de MATLAB para obtener lecturas de temperatura en °C.
+3. Mostrar la gráfica resultante del termómetro digital considerando 2000 datos e induciendo variaciones de temperatura para observar la rapidez de respuesta del instrumento.
+4. Escribir conclusiones al respecto.
+
+**Fecha de Entrega: Lunes 25 de enero 2021**
