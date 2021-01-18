@@ -26,5 +26,41 @@ Sin embargo, nos interesa conocer el valor de la resistencia _R_ asociada al NTC
 
 Una vez calculado el valor de _R_, entonces podemos sustituirla en la ecuación de Steinhart-Hart para obtener el valor de temperatura _T_.
 
-### Paso 1: Arma el siguiente circuito
+### Paso 2: Arma el siguiente circuito
+Una vez realizado el análisis del termómetro, es necesario armar el divisor de voltaje y conectarlo con la tarjeta Arduino como se muestra a continuación:
+
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/NTC_arduino.png)
+
+### Paso 3: Código de Arduino
+
+```C
+
+int NTCPin = 1;
+int valor;
+float V2;
+float V1= 5.0;
+int Rs = 10000;
+float logR, R, T, Tc;
+
+
+void setup() {
+Serial.begin(115200);
+}
+
+void loop() {
+
+  valor = analogRead(NTCPin);
+  V2 = valor *V1 /1023.0;
+  R = Rs* ((V1/V2) -1);
+  
+  // T = ECUCACIÓN DE STEINHART-HART
+
+
+  Tc = T - 273.15; // Conversión a °C
+
+
+  Serial.println(T);
+  delay(500);
+}
+
+```
