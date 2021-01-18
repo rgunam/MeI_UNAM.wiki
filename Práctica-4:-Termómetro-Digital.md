@@ -16,7 +16,13 @@ Dado que un termistor es un sensor de tipo resistivo, es necesario medir el valo
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/divisor2.png)
 
-En donde _Vin_ será el voltaje proporcionado por la tarjeta Arduino, NTC es el sensor y R1 una resistencia de valor conocido. 
+En donde _V1_ será el voltaje proporcionado por la tarjeta Arduino, NTC es el sensor y _Rs_ una resistencia de valor conocido. Así, el voltaje en la salida del divisor _V2_ está dado por
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/div_anal.PNG)
+
+Sin embargo, nos interesa conocer el valor de la resistencia _R_ asociada al NTC, por lo que despejando a R obtenemos que
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/R_divisor.PNG)
 
 ### Paso 1: Arma el siguiente circuito
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/NTC_arduino.png)
