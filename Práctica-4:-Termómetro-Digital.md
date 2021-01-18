@@ -64,3 +64,5 @@ void loop() {
 }
 
 ```
+
+### Paso 4: Lectura de datos con MATLAB
