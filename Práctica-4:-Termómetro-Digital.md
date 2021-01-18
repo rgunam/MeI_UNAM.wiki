@@ -22,7 +22,9 @@ En donde _V1_ será el voltaje proporcionado por la tarjeta Arduino, NTC es el s
 
 Sin embargo, nos interesa conocer el valor de la resistencia _R_ asociada al NTC, por lo que despejando a R obtenemos que
 
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/R_divisor.PNG)
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/r_divisor.PNG).
+
+Una vez calculado el valor de _R_, entonces podemos sustituirla en la ecuación de Steinhart-Hart para obtener el valor de temperatura _T_.
 
 ### Paso 1: Arma el siguiente circuito
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/NTC_arduino.png)
