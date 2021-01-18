@@ -11,5 +11,12 @@ Diseñar y poner en funcionamiento un termómetro digital con base en un termist
 * Ecuación de Steinhart-Hart
 * Rangos de operación y aplicaciones de los termistores.
 
+### Paso 1: Diseño conceptual
+Dado que un termistor es un sensor de tipo resistivo, es necesario medir el valor de la resistencia eléctrica asociada a la variación de temperatura. Para ello, implementaremos el esquema de medición a través de un divisor de voltaje de la forma:
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/divisor2.png)
+
+En donde _Vin_ será el voltaje proporcionado por la tarjeta Arduino, NTC es el sensor y R1 una resistencia de valor conocido. 
+
 ### Paso 1: Arma el siguiente circuito
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/NTC_arduino.png)
