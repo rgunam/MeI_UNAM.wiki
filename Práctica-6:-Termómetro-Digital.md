@@ -4,7 +4,9 @@
 Diseñar y poner en funcionamiento un termómetro digital con base en un termistor. Desarrollar una interfaz en MATLAB para graficar de forma continua la temperatura sensada por el instrumento.
 
 ***
-## Actividad Previa: Investigar:
+## Actividad Previa: 
+
+Investigar:
 
 * ¿Qué es un termistor?
 * ¿Cuales son los tipos de termistores que existen?
@@ -31,37 +33,54 @@ Una vez realizado el análisis del termómetro, es necesario armar el divisor de
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/NTC_arduino.png)
 
-### Paso 3: Código de Arduino
+### Paso 3: Interfaz Arduino - MATLAB
 
-```C
+De acuerdo con el tutorial [Arduino y MATLAB](https://github.com/rgunam/MeI_UNAM/wiki/Pr%C3%A1ctica-3:-Arduino-y-MATLAB), podemos establecer una conexión directa entre la tarjeta Arduino y MATLAB. Bajo dicha filosofía, la plantilla de código para realizar la lectura del divisor de voltaje conectado a la entrada analógica A1 de Arduino es el siguiente
 
-int NTCPin = 1;
-int valor;
-float V2;
-float V1= 5.0;
-int Rs = 10000;
-float logR, R, T, Tc;
+```MATLAB
+
+clear all
+close all
+clc
+
+a = arduino('COM4','UNO');
+
+N = 1000; %numero de lecturas
+t_ini = 1; %tiempo inicial
+x=0;
+
+%Parámetros del termómetro Digital
+
+V1 = 5; %Voltaje de entrada
+Rs = 10000; % Resistencia conocida
 
 
-void setup() {
-Serial.begin(115200);
-}
 
-void loop() {
-
-  valor = analogRead(NTCPin);
-  V2 = valor *V1 /1023.0;
-  R = Rs* ((V1/V2) -1);
+while (t_ini<N) %ciclo para tomar N lecturas
+  V2 = readVoltage(a,'A1');
+  %toma la lectura del canal A0 de arduino, el resultado es el voltaje
+  %directamente calculado por:
+  %volts = (ADC*5)/1023
   
-  // T = ECUCACIÓN DE STEINHART-HART
+  % Conversión de voltaje a resistencia
+  R = Rs * ((V1/V2) - 1);
+  
+  % Escribir AQUÍ la ecuación de Steinhart-Hart para convertir
+  % de Resistencia a Temperatura
+  
 
-
-  Tc = T - 273.15; // Conversión a °C
-
-
-  Serial.println(T);
-  delay(500);
-}
+  Tc = T - 273.15; % Convierte a °C
+  
+  
+  
+  
+  %esto es para graficar en "tiempo-real"
+  x=[x,Tc];
+  plot(x)
+  grid on
+  t_ini=t_ini+1; %cada ciclo se incrementa la variable de conteo
+  drawnow
+end
 
 ```
 
