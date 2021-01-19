@@ -257,6 +257,3 @@ _Nota: Deberás seleccionar la frecuencia de corte de acuerdo con lo estudiado p
 
 Como resultado del ejercicio deberás mostrar la señales en tiempo (sin filtrar y filtrada) para cada inciso, y la respuesta en frecuencia para cada filtro.
 
-**Formato de entrega:** Enviar un documento .pdf al correo del profesor.
-
-**Fecha de entrega:** Lunes 8 de junio de 2020.
