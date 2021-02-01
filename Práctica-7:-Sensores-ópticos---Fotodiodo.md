@@ -38,5 +38,37 @@ En forma práctica, realizaremos lo descrito en los pasos anteriores empleando u
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/bp34_ac.png)
 
 
-### Paso 4: Interfaz Arduino - Matlab
+### Paso 4: Interfaz Arduino - MATLAB
+
+De acuerdo con el tutorial [Arduino y MATLAB](https://github.com/rgunam/MeI_UNAM/wiki/Pr%C3%A1ctica-3:-Arduino-y-MATLAB), podemos establecer una conexión directa entre la tarjeta Arduino y MATLAB. La plantilla de código para realizar la lectura del voltaje asociado al fotodiodo,  conectado a la entrada analógica A0 de Arduino es el siguiente
+
+```MATLAB
+
+clear all
+close all
+clc
+
+a = arduino('COM4','UNO');
+
+N = 1000; %numero de lecturas
+t_ini = 1; %tiempo inicial
+x=0;
+
+
+
+while (t_ini<N) %ciclo para tomar N lecturas
+  V = readVoltage(a,'A0');
+  %toma la lectura del canal A0 de arduino, el resultado es el voltaje
+  %directamente calculado por:
+  %volts = (ADC*5)/1023
+  
+    %esto es para graficar en "tiempo-real"
+  x=[x,V];
+  plot(x)
+  grid on
+  t_ini=t_ini+1; %cada ciclo se incrementa la variable de conteo
+  drawnow
+end
+
+```
 
