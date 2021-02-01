@@ -14,5 +14,8 @@ Investigar:
 * Aplicaciones de los fotodiodos
 
 ### Paso 1: Diseño conceptual
-Un fotodiodo es un sensor ACTIVO. En general, es un dispositivo capaz de generar una corriente eléctrica dependiendo del número de fotones que inciden sobre su superficie. Así, de forma práctica es necesario medir la corriente eléctrica producida por el fotodiodo. La forma más simple para medir corriente eléctrica está dada por el siguiente circuito:
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/divisor.png)
+Un fotodiodo es un sensor ACTIVO. En general, es un dispositivo capaz de generar una corriente eléctrica dependiendo del número de fotones que inciden sobre su superficie. Así, de forma práctica es necesario medir la corriente eléctrica producida por el fotodiodo. La forma más simple para medir corriente eléctrica está dada por el siguiente circuito
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/current_resistor.png)
+
+En donde, 
