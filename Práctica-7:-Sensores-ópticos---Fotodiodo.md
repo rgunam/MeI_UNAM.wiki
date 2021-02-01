@@ -35,4 +35,4 @@ En forma práctica, realizaremos lo descrito en los pasos anteriores empleando u
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/pd_Arduino.png)
 
 **NOTA: Es importante identificar el ánodo (+) y el cátodo (-) del BPW34 de acuerdo con la siguiente figura**
-![](https://github.com/rgunam/MeI_UNAM/blob/master/img/bpw34_ac.png)
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/bp34_ac.png)
