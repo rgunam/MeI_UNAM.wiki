@@ -21,3 +21,9 @@ Un fotodiodo es un sensor ACTIVO. En general, es un dispositivo capaz de generar
 En donde, _I_ es una fuente de corriente (o la salida del fotodiodo), y _R_ es un resistor de valor conocido. De acuerdo con la ley de Ohm, la caída de potencial en el resistor es _VR_, el cual podemos medir fácilmente. Entonces, sí este último es medido y _R_ es conocida, la corriente está dada por
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/curr_volt.PNG)
+
+### Paso 2: Circuito para fotodiodo BPW34
+Siguiendo la filosofía anterior, para el fotodiodo BPW34 es necesario analizar el siguiente circuito 
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/bpw34.png)
+
+El fotodiodo BPW34 está polarizado en inversa con una fuente de voltaje de 5 volts. La corriente _I_ generada por el fotodiodo es sensada por el resistor _R_, de tal forma que es posible medir el voltaje en este último _VR_, y obtener el valor de la corriente de acuerdo a la ecuación anterior.
