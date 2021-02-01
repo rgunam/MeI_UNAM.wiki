@@ -26,4 +26,6 @@ En donde, _I_ es una fuente de corriente (o la salida del fotodiodo), y _R_ es u
 Siguiendo la filosofía anterior, para el fotodiodo BPW34 es necesario analizar el siguiente circuito 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/bpw34.png)
 
-El fotodiodo BPW34 está polarizado en inversa con una fuente de voltaje de 5 volts. La corriente _I_ generada por el fotodiodo es sensada por el resistor _R_, de tal forma que es posible medir el voltaje en este último _VR_, y obtener el valor de la corriente de acuerdo a la ecuación anterior.
+El fotodiodo BPW34 está polarizado en inversa con una fuente de voltaje de 5 volts. La corriente _I_ generada por el fotodiodo es sensada por el resistor _R_, de tal forma que es posible medir el voltaje en este último _VR_, y obtener el valor de la corriente de acuerdo a la ecuación anterior. De esta última es importante notar que entre mayor sea el valor de _R_, mayor será el valor del voltaje medido. En primera instancia se sugiere utilizar una resistencia entre 10 y 50 k.
+
+
