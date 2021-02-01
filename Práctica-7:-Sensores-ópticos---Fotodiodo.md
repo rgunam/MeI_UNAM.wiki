@@ -18,4 +18,6 @@ Un fotodiodo es un sensor ACTIVO. En general, es un dispositivo capaz de generar
 
 ![](https://github.com/rgunam/MeI_UNAM/blob/master/img/current_resistor.png)
 
-En donde, 
+En donde, _I_ es una fuente de corriente (o la salida del fotodiodo), y _R_ es un resistor de valor conocido. De acuerdo con la ley de Ohm, la caída de potencial en el resistor es _VR_, el cual podemos medir fácilmente. Entonces, sí este último es medido y _R_ es conocida, la corriente está dada por
+
+![](https://github.com/rgunam/MeI_UNAM/blob/master/img/curr_volt.PNG)
