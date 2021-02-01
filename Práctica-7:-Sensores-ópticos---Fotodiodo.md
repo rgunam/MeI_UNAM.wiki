@@ -74,3 +74,8 @@ end
 
 **Nota: Recuerda que lo que se gráfica es el voltaje en la resistencia de sensado. Modifica el programa para que dicho voltaje sea convertido a la corriente _I_ que está generando el fotodiodo.**
 
+
+***
+## ACTIVIDAD
+
+Otra forma de medir la corriente generada por un fotodiodo es mediante un circuito convertidor corriente-voltaje, también llamado a**mplificador de transimpedancia (TIA)** . La actividad consiste en construir el circuito TIA para leer la corriente del fotodiodo BPW34, e investigar las ventajas del TIA sobre el medidor con resistencia de sensado.
