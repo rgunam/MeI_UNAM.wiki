@@ -96,4 +96,3 @@ En donde podemos observar 10 barras en el histograma, y en rojo la PDF Gaussiana
 
 **Los resultados de los puntos solicitados en la actividad, así como las observaciones y conclusiones obtenidas, deberán entregarse en un documento pdf a través de la plataforma Teams.**
 
-### Fecha de entrega: Lunes 19 de octubre de 2020.
