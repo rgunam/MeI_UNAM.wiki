@@ -186,6 +186,5 @@ Además, deberás investigar cuales son sus aplicaciones más comunes en el áre
 
 Simular el funcionamiento de ambos amplificadores mediante un programa de MATLAB, mostrar el código y las gráficas resultantes.
 
-**Formato de entrega:** Enviar un documento .pdf al correo del profesor.
+**Formato de entrega:** Enviar documento .pdf
 
-**Fecha de entrega:** Miércoles 20 de mayo de 2020.
