@@ -97,4 +97,4 @@ Para probar que el termómetro funcione correctamente, basta con comparar las le
 3. Mostrar la gráfica resultante del termómetro digital considerando 2000 datos e induciendo variaciones de temperatura para observar la rapidez de respuesta del instrumento.
 4. Escribir conclusiones al respecto.
 
-**Fecha de Entrega: Lunes 25 de enero 2021**
+**Fecha de Entrega: Miércoles 11 de mayo de 2022**
