@@ -86,7 +86,7 @@ end
 
 ### Paso 4: Pruebas de funcionamiento.
 
-Para probar que el termómetro funcione correctamente, basta con comparar las lecturas de nuestro dispositivo con las de uno de referencia. Además, puedes incrementar la temperatura del sensor frotando su superficie con las llemas de los dedos. 
+Para probar que el termómetro funcione correctamente, basta con comparar las lecturas de nuestro dispositivo con las de uno de referencia. Además, puedes incrementar la temperatura del sensor frotando su superficie con las yemas de los dedos. 
 
 
 ***
